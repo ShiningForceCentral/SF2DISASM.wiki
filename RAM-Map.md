@@ -4,7 +4,6 @@
 
 |Address |Description |
 |:-------|:-----------|
-
 |0xFF0000              |battle scene text message #s with arguments, all word length, stack
 |0xFF3000              |pixel data for tileset 1
 |0xFF4400              |obstruction data for current moving character (terrain values for all movable tiles (including targetting))
