@@ -2,6 +2,7 @@
 - **[Shining Force II Forum](http://forums.shiningforcecentral.com/viewforum.php?f=5)**
 
 - **[ROM Map](https://github.com/wizardwhosaysni/SF2DISASM/wiki/ROM-Map)**
+- **[Unused ROM space](https://github.com/ShiningForceCentral/SF2DISASM/wiki/Unused-space)**
 - **[RAM Map](https://github.com/wizardwhosaysni/SF2DISASM/wiki/RAM-Map)**
 - **[Flag Map](https://github.com/ShiningForceCentral/SF2DISASM/wiki/Flag-Map)**
 
