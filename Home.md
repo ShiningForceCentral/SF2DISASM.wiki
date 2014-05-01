@@ -6,7 +6,7 @@ Shining Force II forums at SFC : [http://forums.shiningforcecentral.com/viewforu
 
 ROM MAP : [https://github.com/wizardwhosaysni/SF2DISASM/wiki/ROM-Map](https://github.com/wizardwhosaysni/SF2DISASM/wiki/ROM-Map)
 
-RAM MAP
+RAM MAP : [https://github.com/wizardwhosaysni/SF2DISASM/wiki/RAM-Map](https://github.com/wizardwhosaysni/SF2DISASM/wiki/RAM-Map)
 
 
 
