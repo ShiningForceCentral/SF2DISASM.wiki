@@ -4,7 +4,7 @@ Welcome to the SF2DISASM wiki!
 
 Shining Force II forums at SFC : [http://forums.shiningforcecentral.com/viewforum.php?f=5](http://forums.shiningforcecentral.com/viewforum.php?f=5)
 
-ROM MAP
+ROM MAP : [https://github.com/wizardwhosaysni/SF2DISASM/wiki/ROM-Map](https://github.com/wizardwhosaysni/SF2DISASM/wiki/ROM-Map)
 
 RAM MAP
 
