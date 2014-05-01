@@ -1,0 +1,8 @@
+
+* [Shining Force II Forum](http://forums.shiningforcecentral.com/viewforum.php?f=5)
+
+* [ROM Map](https://github.com/wizardwhosaysni/SF2DISASM/wiki/ROM-Map)
+* [RAM Map](https://github.com/wizardwhosaysni/SF2DISASM/wiki/RAM-Map)
+
+* [Music Index](https://github.com/wizardwhosaysni/SF2DISASM/wiki/Music-Index)
+* [SFX Index](https://github.com/wizardwhosaysni/SF2DISASM/wiki/SFX-Index)
