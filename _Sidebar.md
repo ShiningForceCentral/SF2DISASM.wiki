@@ -1,4 +1,3 @@
-
 * [Shining Force II Forum](http://forums.shiningforcecentral.com/viewforum.php?f=5)
 
 * [ROM Map](https://github.com/wizardwhosaysni/SF2DISASM/wiki/ROM-Map)
