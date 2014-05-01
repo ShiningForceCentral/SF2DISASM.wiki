@@ -8,5 +8,8 @@ ROM MAP : [https://github.com/wizardwhosaysni/SF2DISASM/wiki/ROM-Map](https://gi
 
 RAM MAP : [https://github.com/wizardwhosaysni/SF2DISASM/wiki/RAM-Map](https://github.com/wizardwhosaysni/SF2DISASM/wiki/RAM-Map)
 
+Music Index : 
+
+SFX Index : [https://github.com/wizardwhosaysni/SF2DISASM/wiki/SFX-Index](https://github.com/wizardwhosaysni/SF2DISASM/wiki/SFX-Index)
 
 
