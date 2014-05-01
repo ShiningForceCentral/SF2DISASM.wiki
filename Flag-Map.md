@@ -1,6 +1,6 @@
 ### Flag Map
 
-1 flag per bit from 0xF686 in RAM, stored from most significant bit to less significant one
+1 flag per bit from 0xF686 in RAM, stored from most significant bit to less significant one. 
 A flag is indexed by its position in the list
 
 |Address in RAM               |Description|
