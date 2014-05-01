@@ -3,6 +3,7 @@
 
 - **[ROM Map](https://github.com/wizardwhosaysni/SF2DISASM/wiki/ROM-Map)**
 - **[RAM Map](https://github.com/wizardwhosaysni/SF2DISASM/wiki/RAM-Map)**
+- **[Flap Map](https://github.com/ShiningForceCentral/SF2DISASM/wiki/Flag-Map)**
 
 - **[Music Index](https://github.com/wizardwhosaysni/SF2DISASM/wiki/Music-Index)**
 - **[SFX Index](https://github.com/wizardwhosaysni/SF2DISASM/wiki/SFX-Index)**
