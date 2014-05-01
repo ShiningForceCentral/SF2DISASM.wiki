@@ -4,3 +4,5 @@ Welcome to the SF2DISASM wiki!
 
 Table of contents is on the right sidebar.
 
+Useful link for wiki editing : [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
