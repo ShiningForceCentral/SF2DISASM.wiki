@@ -4,16 +4,23 @@
 
 |Address |Description |
 |:-------|:-----------|
-|0xFF0000              |battle scene text message #s with arguments, all word length, stack
-|0xFF3000              |pixel data for tileset 1
+|0xFF0000              |battle scene text message #s with arguments, all word length, stack, pixel data for tileset 3
+|0xFF1000              |pixel data for tileset 1
+|0xFF2000              |pixel data for tileset 4
+|0xFF3000              |pixel data for tileset 5, battle backgrounds
 |0xFF4400              |obstruction data for current moving character (terrain values for all movable tiles (including targetting))
 |0xFF4D00              |obstruction data for current moving character (boolean values for all movable tiles (including targetting))
 |0xFF5600              |possible targets on each map tile during battle (FF if no target) (during targetting only)
 |0xFF5F00              |obstruction data for battle map (terrain)
-|0xFF6802              |pixel data for textbox
+|0xFF6802              |pixel data for textbox, pixel data for tileset 2?
+|0xFF9004              |spell icon graphics (when in a status screen)
+|0xFF9304              |item icons (plus jewels of light / evil) in status screen
 |0xFF9803              |whether or not current enemy is currently moving (00 or FF)
 |0xFF9804              |move order for enemy (00-03, one tile per byte, until FF is found)
+|0xFF9B04-0xFFA303       |animating tiles used on current map
+|0xFFA304-0xFFA703       |some other kind of map tiles... possibly also animated?
 |0xFFA804-0xFFA80B       |camera pos, and layer pos/parallax?
+|0xFFA80C              |word related to screen shake effect
 |0xFFA810              |camera X relative to 0 ???
 |0xFFA812              |camera Y relative to 0 ???
 |0xFFA814              |camera X relative to map bounds ???
@@ -23,13 +30,19 @@
 |0xFFA81C              |camera X dest relative to map bounds ???
 |0xFFA81E              |camera Y dest relative to map bounds ???
 |0xFFA82C              |seems to hold who the current player entity is, or if player has control at all, or something like this
-|0xFFA82D              |goes to 1 very quickly when entering a house (layer disappearing?)
+|0xFFA82D              |goes to 1 very quickly when entering a house (layer disappearing?)... used in csc34_setBlocks
 |0xFFA82E-0xFFA849       |map properties, loaded on map load
 |0xFFA84A              |current event type and args
+|0xFFA84C              |related to how map transitions (eg scroll left/right/up/down)
+|0xFFA84D              |new map ID when warping to new map
+|0xFFA84E              |starting X position when warping to new map
+|0xFFA84F              |starting Y position when warping to new map
+|0xFFA850              |starting facing when warping to new map
 |0xFFA86A              |address of tile animations for current map, or FFFFFFFF if none
 |0xFFA86E              |seemingly always 1, loaded during map properties load ???
+|0xFFA870              |current map ID (originates @ FFF711?)
 |0xFFA876              |address of end of window tile information
-|0xFFA87e              |current windows information list; entries are 16 bytes (address of tiles, width, height, x, y, from/to animation coords?)
+|0xFFA87E              |current windows information list; entries are 16 bytes (address of tiles, width, height, x, y, from/to animation coords?)
 |0xFFA902              |start of entity information
 |0xFFAF02              |tile cursor entity information
 |0xFFAF42              |holds which roof hide script we're doing (so we know which to undo); 0 when none
@@ -39,6 +52,7 @@
 |0xFFAF72              |Huffman length
 |0xFFAF74              |decoded symbol
 |0xFFAF7A              |list of items/spells for diamond-menu
+|0xFFAF7A              |area of effect for spells and whatnot (word)
 |0xFFAF90              |battle: tile position of currently moving (x, y)
 |0xFFAFA0              |64 1-byte slots for entities ???
 |0xFFAFE7              |current diamenu choice (0-3)
@@ -54,14 +68,18 @@
 |0xFFB083              |flag for whether or not we're done with typewritering
 |0xFFB084              |state of mouth (0-1)
 |0xFFB096              |width of current window in tiles???
+|0xFFB096              |walking sound ($4F normally, $63 if Chirrup, $00 outside battle)
 |0xFFB09C              |which sound to use for speech blips
 |0xFFB09E              |highest sound ???
 |0xFFB0A0              |currently used portrait
-|0xFFB0A8              |seems to control whether to transition windows???
-|0xFFB0A9              |debug mode is set (FF000000)
-|0xFFB0AD              |current map's music index ???
-|0xFFB0AE              |list of indexes, relative to whatever we're doing (items in shop, members in force (all/join/purge), etc)
-|0xFFB12e              |number of entries in the index list (starting at RAM:b0ae)
+|0xFFB0A8              |special turbo; $00 (not set) or $FF (set)
+|0xFFB0A9              |debug mode code; $00 (not entered) or $FF (entered)
+|0xFFB0AA              |control opponent; $00 (not set) or $FF (set)
+|0xFFB0AB              |auto battle; $00 (not set) or $FF (set)
+|0xFFB0AC              |cheat mode config code; $00 (not entered) or $FF (entered)
+|0xFFB0AD              |map properties - music to play
+|0xFFB0AE-0xFFB0ED       |list of indexes, relative to whatever we're doing (items in shop, members in force (all/join/purge), etc)
+|0xFFB12E              |number of entries in the index list (starting at RAM:b0ae)
 |0xFFB130              |current page of items (shop or caravan)
 |0xFFB132              |current item on page (relative)
 |0xFFB134              |number of items on page
@@ -70,6 +88,7 @@
 |0xFFB13f              |textbox state ??? (1 normally, 2 when animating in or out, 3 when displayed)
 |0xFFB140              |1-byte slots containing the entity number of every PC
 |0xFFB160              |1-byte slots containing the entity number of loaded NPCs
+|0xFFB188              |music play in battle; 02=unpro, 03=promo, 05=enemy, 06=boss, 07=zeon
 |0xFFB18A              |currently moving battle entity
 |0xFFB18c              |currently moving battle entity's action (spell or item idx)
 |0xFFB19A              |whether or not camera has to move (00 or FF)
@@ -99,10 +118,11 @@
 |0xFFb58a              |list of dead members ???
 |0xFFb62a              |gold gained from skirmish ???
 |0xFFB62C              |amount of experience gained from action
-|0xFFB62E              |current action type
+|0xFFB62E              |current action type; 0=attack, 1=magic, 02=item, 03=stay, 04=explode, 05=muddle, 06=laser
 |0xFFB630              |selected item/spell number for use
 |0xFFB632              |unit index targetted by item
 |0xFFB634              |selected item slot to use (00 through 03)
+|0xFFB636              |related to double/counter .... 00 = normal attack, 01 = double attack, 02 = counter attack
 |0xFFB638              |current spell idx in battle, for name/effect
 |0xFFB63A              |current spell level in battle, for name/effect
 |0xFFb63c              |current item idx in battle, for name/effect
