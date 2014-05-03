@@ -155,7 +155,11 @@
 |0xFFD020              |palette 2 (2 bytes each color, ?BGR)
 |0xFFD040              |palette 3 (2 bytes each color, ?BGR)
 |0xFFD060              |palette 4 (2 bytes each color, ?BGR)
-|0xFFDC80              |start of entity info ???
+|0xFFD080-0xFFD09F       |palette for battle sprites, palette for current map
+|0xFFD0C0-0xFFD0DF       |palette for U/I sprites
+|0xFFDC80-0xFFDCFF       |start of entity info / sprite table? 16 entries of 8 bytes
+|0xFFDD00-0xFFDDFF       |sprite table... for force members? 32 entries of 8 bytes
+|0xFFDE00-0xFFDE7F       |sprite table? 16 entries of 8 bytes
 |0xFFDE80              |loaded number
 |0xFFDE97              |player 1 state of buttons (80=start, 40=A, 20=C, 10=B, 8=right, 4=left, 2=down, 1=up)
 |0xFFDE98              |player 1 state of buttons (80=start, 40=A, 20=C, 10=B, 8=mode, 4=X, 2=Y, 1=Z)
@@ -166,6 +170,7 @@
 |0xFFDEE0              |number of songs in stack
 |0xFFDEE1              |current song playing
 |0xFFDEE2              |previous songs
+|0xFFDEF0-0xFFDEF5       |related to various screen effects (fade, flash, tint) and their speed
 |0xFFdef7|
 |0xFFdef8              |what kind of action we're currently doing
 |0xFFdef9              |ticks of current second; increments RAM:df20 when hits 0x40
@@ -179,7 +184,7 @@
 |0xfff604              |deals section contents (4 bits per item idx, number of that item idx in deals so up to 15 (f))
 |0xFFF644              |number of items in caravan
 |0xFFF646              |idxes of items in caravan (1 byte each, 7f for no item, 64 items)
-|0xFFF686              |flags
+|0xFFF686-0xFFF702       |flags
 |0xFFF706              |camera lock x1
 |0xFFF707              |camera lock y1
 |0xFFF708              |camera lock x2
@@ -187,8 +192,11 @@
 |0xFFF710              |holds which player entity we are (00=BOWIE, 01=caravan, 02=raft)
 |0xFFF711              |holds which map index we're currently using
 |0xFFF712              |holds which battle we're currently doing
+|0xFFF713              |raft x coord
+|0xFFF714              |raft y coord
+|0xFFF715              |raft facing
 |0xFFF719              |holds which church we last saved at (for teleporting back after we EGRESS or lose)
 |0xFFF71A              |current turn order 2 byte pairs (index, altered agility score)
 |0xFFF79A              |current turn index * 2 (or current byte of F71A)
-|0xFFF7A8              |current mithril weapon index (may be after too, for multiple)
+|0xFFF7A8-0xFFF7AE       |current mithril weapon index (may be after too, for multiple) as a word
 |0xFFFF38              |holds which script line index we're currently using
