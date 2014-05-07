@@ -65,4 +65,5 @@ Address 10  animated tiles data
 
 # RAM
 
-* Blocks are loaded into RAM at 0xFF2000.
+* Map layout definition (block indexes) are loaded into RAM at 0xFF0000.
+* Block definitions (VDP tile indexes) are loaded into RAM at 0xFF2000.
