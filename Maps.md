@@ -23,8 +23,8 @@ Byte 5      tileset number for obstructed empty space ???
 Byte 6      tileset numbre for decoration on background layer ???
 Byte 7...   10 addresses
 
-Address 1   block data
-Address 2   map data
+Address 1   compressed block definitions (tile indexes from 5 used tilesets)
+Address 2   compressed map layout (block indexes from section 1)
 Address 3   map properties (size, music, etc) -- different "rooms" go in order
 
     Byte 00-01  X1 bound
