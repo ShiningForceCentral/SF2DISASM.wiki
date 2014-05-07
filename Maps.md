@@ -53,10 +53,14 @@ Address 10  animated tiles data
 # Components
 
 ## Tiles
-A tile is an 8x8 arrangement of pixels.
+A tile is an 8x8 arrangement of pixels. Tile pixel data is stored in VRAM. The first tileset of a map starts at tile index 0x100 in VRAM, and since each tileset is 128 tiles, that means tileset #2 is at 0x180, tileset #3 is at 0x200, etc.  We will call this the **VDP Tile Index**.
 
 ## Tileset
 A tileset is a set of 128 tiles.
 
 ## Block
-A block is 3x3 arrangement of tiles, defined per map.
+A block is 3x3 arrangement of tiles, defined per map.  Each block is 18 bytes (9 tiles * 2 bytes per tile), and each 2 bytes represents one **VDP Tile Index**.  In addition to the **VDP Tile Indexes**, each tile index contains 2 bits -- one for horizontally flipped (0x0800), and one for vertically flipped (0x0400).
+
+# RAM
+
+* Blocks are loaded into RAM at 0xFF2000.
