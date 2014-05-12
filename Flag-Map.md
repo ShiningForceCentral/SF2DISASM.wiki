@@ -3,38 +3,38 @@
 1 flag per bit from 0xF686 in RAM, stored from most significant bit to less significant one. 
 A flag is indexed by its position in the list
 
-|Address in RAM               |Description|
-|:--------------------------|:----------|
-|0xF686-0..0XF689-7	|000..01F	Character Joined Flags
-|0xF68A-0..0xF68D-7	|020..040	Character in Battle Party Flags
-|0xF68E-0		|041		Raft Available
-|0xF68E-1..0xF68F-5	|042..04D	Followers setups (Caravan, Sarah+Chester, Peter, Oddler, Fairy, Sir Astral, Lemon, Kazin, Slade, Astral+King+Advisor, Luke, Zink, Old Man)
-|0xF68F-6..0xF68F-7	|04E..04F	Difficulty
-|0xF690-0..0xF695-7	|050..07F	Main Gameflow ? Details below : 
-|0xF690-0				|Set when a new game begins
-|0xF690-1				|
-|0xF690-2				|
-|0xF690-3				|
+|Address in RAM             |Hex Index|Dec Index|Description|
+|:--------------------------|:--------|:--------|:----------|
+|0xF686-0..0XF689-7	|||000..01F	Character Joined Flags
+|0xF68A-0..0xF68D-7	|||020..040	Character in Battle Party Flags
+|0xF68E-0		|||041		Raft Available
+|0xF68E-1..0xF68F-5	|||042..04D	Followers setups (Caravan, Sarah+Chester, Peter, Oddler, Fairy, Sir Astral, Lemon, Kazin, Slade, Astral+King+Advisor, Luke, Zynk, Old Man)
+|0xF68F-6..0xF68F-7	|||04E..04F	Difficulty
+|0xF690-0..0xF695-7	|||050..07F	Main Gameflow ? Details below : 
+|0xF690-0				|||Set when a new game begins
+|0xF690-1				|||
+|0xF690-2				|||
+|0xF690-3				|||
 |0xF690-4|
 |0xF690-5|
 |0xF690-6|
 |0xF690-7|
-|0xF691-0				|Set when game is saved from a battle
-|0xF691-1				|Last answer to story-related Yes/No question
-|0xF691-2				|battle region trigger 0
-|0xF691-3				|battle region trigger 1
-|0xF691-4				|battle region trigger 2
-|0xF691-5				|battle region trigger 3
-|0xF691-6				|battle region trigger 4
-|0xF691-7				|battle region trigger 5
-|0xF692-0				|battle region trigger 6
-|0xF692-2				|battle region trigger 7
-|0xF692-3				|battle region trigger 8
-|0xF692-4				|battle region trigger 9
-|0xF692-5				|battle region trigger 10
-|0xF692-6				|battle region trigger 11
-|0xF692-7				|battle region trigger 12
-|0xF692-8				|battle region trigger 13
+|0xF691-0				|||Set when game is saved from a battle
+|0xF691-1				|||Last answer to story-related Yes/No question
+|0xF691-2				|||battle region trigger 0
+|0xF691-3				|||battle region trigger 1
+|0xF691-4				|||battle region trigger 2
+|0xF691-5				|||battle region trigger 3
+|0xF691-6				|||battle region trigger 4
+|0xF691-7				|||battle region trigger 5
+|0xF692-0				|||battle region trigger 6
+|0xF692-2				|||battle region trigger 7
+|0xF692-3				|||battle region trigger 8
+|0xF692-4				|||battle region trigger 9
+|0xF692-5				|||battle region trigger 10
+|0xF692-6				|||battle region trigger 11
+|0xF692-7				|||battle region trigger 12
+|0xF692-8				|||battle region trigger 13
 |0xF693-0|
 |0xF693-1|
 |0xF693-2|
@@ -67,11 +67,11 @@ A flag is indexed by its position in the list
 |0xF695-5|
 |0xF695-6|
 |0xF695-7|
-|0xF696-0..0xF6A6-7	|080..0FF	Items Found. Details below : 
-|0xF696-0				|Medical Herb (Granseal school basement, vase)
-|0xF696-1				|Medical Herb (Granseal castle weapons storage, chest)
-|0xF696-2				|Angel Wing (Granseal school weapons storage, chest)
-|0xF696-3				|Antidote (Granseal castle weapons storage, chest)
+|0xF696-0..0xF6A6-7	|||080..0FF	Items Found. Details below : 
+|0xF696-0				|||Medical Herb (Granseal school basement, vase)
+|0xF696-1				|||Medical Herb (Granseal castle weapons storage, chest)
+|0xF696-2				|||Angel Wing (Granseal school weapons storage, chest)
+|0xF696-3				|||Antidote (Granseal castle weapons storage, chest)
 |0xF696-4|
 |0xF696-5|
 |0xF696-6|
@@ -156,35 +156,35 @@ A flag is indexed by its position in the list
 |0xF6A0-5|
 |0xF6A0-6|
 |0xF6A0-7|
-|0xF6B7-7				|Set after first save, or at first battle's start cutscene
-|0xF6B8-1				|Set when guard opens the way to Tower for the first time / Cleared when battle 1 completed
-|0xF6B8-2				|Set when JAHA joins the Force / Cleared when Battle 2 completed
-|0xF6B8-3				|Set when battle 3 engaged
-|0xF6BE-3				|Set at the beginning of Battle 1
-|0xF6BE-4				|Set at the beginning of Battle 2
-|0xF6BE-5				|Set at the beginning of Battle 3
-|0xF6C4-4				|Battle 0 completed
-|0xF6C4-5				|Battle 1 completed
-|0xF6C4-6				|Battle 2 completed
-|0xF6C4-7				|Battle 3 completed
-|0xF6C5-0				|Battle 4 completed
-|0xF6C6-0				|Battle 12 completed
-|0xF6C7-0				|Battle 20 completed
-|0xF6C8-0				|Battle 28 completed
-|0xF6C9-0				|Battle 36 completed
-|0xF6CA-0				|Battle 44 completed
-|0xF6D2-0..0x????-?			|Story related flags. Details below :
-|0xF6D2-0				|Agreed to go to Castle
-|0xF6D1-1				|Bowie has been intercepted by his mother
-|0xF6D1-2				|Bowie has talked to Astral in the school basement
-|0xF6D1-3				|Disagreed to go to Castle
-|0xF6D1-4				|Access to the castle is now authorized by the guards
-|0xF6D1-5				|Astral has leaved the King's room
+|0xF6B7-7				|||Set after first save, or at first battle's start cutscene
+|0xF6B8-1				|||Set when guard opens the way to Tower for the first time / Cleared when battle 1 completed
+|0xF6B8-2				|||Set when JAHA joins the Force / Cleared when Battle 2 completed
+|0xF6B8-3				|||Set when battle 3 engaged
+|0xF6BE-3				|||Set at the beginning of Battle 1
+|0xF6BE-4				|||Set at the beginning of Battle 2
+|0xF6BE-5				|||Set at the beginning of Battle 3
+|0xF6C4-4				|||Battle 0 completed
+|0xF6C4-5				|||Battle 1 completed
+|0xF6C4-6				|||Battle 2 completed
+|0xF6C4-7				|||Battle 3 completed
+|0xF6C5-0				|||Battle 4 completed
+|0xF6C6-0				|||Battle 12 completed
+|0xF6C7-0				|||Battle 20 completed
+|0xF6C8-0				|||Battle 28 completed
+|0xF6C9-0				|||Battle 36 completed
+|0xF6CA-0				|||Battle 44 completed
+|0xF6D2-0..0x????-?			|||Story related flags. Details below :
+|0xF6D2-0				|||Agreed to go to Castle
+|0xF6D1-1				|||Bowie has been intercepted by his mother
+|0xF6D1-2				|||Bowie has talked to Astral in the school basement
+|0xF6D1-3				|||Disagreed to go to Castle
+|0xF6D1-4				|||Access to the castle is now authorized by the guards
+|0xF6D1-5				|||Astral has leaved the King's room
 |0xF6D1-6|
-|0xF6D1-7				|Disagreed to go to Tower
-|0xF6D2-0				|Agreed to go to Tower
-|0xF6D2-1				|Astral has exorcised the King
-|0xF6D2-2				|The King has ordered the Force to go see Hawel
+|0xF6D1-7				|||Disagreed to go to Tower
+|0xF6D2-0				|||Agreed to go to Tower
+|0xF6D2-1				|||Astral has exorcised the King
+|0xF6D2-2				|||The King has ordered the Force to go see Hawel
 |0xF6D2-3|
 |0xF6D2-4|
 |0xF6D2-5|
