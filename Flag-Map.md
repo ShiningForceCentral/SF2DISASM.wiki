@@ -6,9 +6,9 @@ A flag is indexed by its position in the list
 |Address in RAM             |Hex Index|Dec Index|Description|
 |:--------------------------|:--------|:--------|:----------|
 |0xF686-0..0XF689-7	|||000..01F	Character Joined Flags
-|0xF68A-0..0xF68D-7	|||020..040	Character in Battle Party Flags
-|0xF68E-0		|||041		Raft Available
-|0xF68E-1..0xF68F-5	|||042..04D	Followers setups (Caravan, Sarah+Chester, Peter, Oddler, Fairy, Sir Astral, Lemon, Kazin, Slade, Astral+King+Advisor, Luke, Zynk, Old Man)
+|0xF68A-0..0xF68D-7	|||020..03F	Character in Battle Party Flags
+|0xF68E-0		|||040		Raft Available
+|0xF68E-1..0xF68F-5	|||041..04D	Followers setups (Caravan, Sarah+Chester, Peter, Oddler, Fairy, Sir Astral, Lemon, Kazin, Slade, Astral+King+Advisor, Luke, Zynk, Old Man)
 |0xF68F-6..0xF68F-7	|||04E..04F	Difficulty
 |0xF690-0..0xF695-7	|||050..07F	Main Gameflow ? Details below : 
 |0xF690-0				|||Set when a new game begins
