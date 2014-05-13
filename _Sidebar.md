@@ -8,3 +8,5 @@
 
 - **[Music Index](https://github.com/wizardwhosaysni/SF2DISASM/wiki/Music-Index)**
 - **[SFX Index](https://github.com/wizardwhosaysni/SF2DISASM/wiki/SFX-Index)**
+
+- **[Terms](httpsS://github.com/ShiningForceCentral/SF2DISASM/wiki/Terms)**
