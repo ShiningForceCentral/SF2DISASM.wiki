@@ -20,8 +20,8 @@ A flag is indexed by its position in the list
 |0xF690-5           |
 |0xF690-6           |
 |0xF690-7           |
-|0xF691-0	    |||Set when game is saved from a battle
-|0xF691-1	    |||Last answer to story-related Yes/No question
+|0xF691-0	    |||set when game is saved from a battle
+|0xF691-1	    |||set after Yes/No decision in story (e.g. set after Bowie said Yes to bringing up the plank on the crashed ship)
 |0xF691-2	    |||battle region trigger 0
 |0xF691-3	    |||battle region trigger 1
 |0xF691-4	    |||battle region trigger 2
