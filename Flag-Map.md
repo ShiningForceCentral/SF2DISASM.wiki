@@ -164,6 +164,7 @@ A flag is indexed by its position in the list
 |0xF6BE-3	    |||Set at the beginning of Battle 1
 |0xF6BE-4	    |||Set at the beginning of Battle 2
 |0xF6BE-5	    |||Set at the beginning of Battle 3
+|0xF6C0-6           |||Set at the beginning of Battle 20
 |0xF6C4-4           |||Battle 0 completed
 |0xF6C4-5	    |||Battle 1 completed
 |0xF6C4-6	    |||Battle 2 completed
