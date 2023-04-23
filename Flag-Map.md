@@ -13,6 +13,8 @@ A flag is indexed by its position in the list
 |0xF68F-6..0xF690-1 |04E..051|0078..0081|Main game setups (difficulty, new game)
 |0xF690-2..0xF690-7 |052..057|0082..0087|Follower setups (Frayja, King+Minister, Rohde)
 |0xF691-0..0xF695-7 |058..07F|0088..0127|Battle mechanics (save from battle, player decision, special enemies)
+|0xF696-0..0xF6A1-5 |080..0DD|0128..0221|Chest, barrel or vase emptied
+|0xF6A1-6..0xF6A5-7 |0DE..0FF|0222..0255|unused flags (for chests, barrels or vases ??)
 |.|.|.|. 
 |0xF690-0	    |||set when a new game has begun
 |0xF690-1	    |||
