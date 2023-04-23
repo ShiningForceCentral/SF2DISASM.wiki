@@ -8,9 +8,9 @@ A flag is indexed by its position in the list
 ||||**Summary**|
 |0xF686-0..0xF689-7 |000..01F|0000..0031|Character Joined
 |0xF68A-0..0xF68D-7 |020..03F|0032..0063|Character in Battle Party
-|0xF68E-0           |040..041|0064..0065|Vehicles Available (Raft, Caravan)
-|0xF68E-1..0xF68F-5 |042..04D|0066..0077|Followers setups (Sarah+Chester, Peter, Oddler, Fairy, Sir Astral, Lemon, Kazin, Slade, Astral+King+Advisor, Luke, Zynk, Old Man)
-|0xF68F-6..0xF68F-7 |04E..04F|0078..0079|Difficulty
+|0xF68E-0           |040..041|0064..0065|Vehicle Available (Raft, Caravan)
+|0xF68E-1..0xF68F-5 |042..04D|0066..0077|Follower setups (Sarah+Chester, Peter, Oddler, Fairy, Sir Astral, Lemon, Kazin, Slade, Astral+King+Advisor, Luke, Zynk, Old Man)
+|0xF68F-6..0xF68F-7 |04E..04F|0078..0079|Difficulty set on witch screen
 |0xF690-0..0xF695-7 |||050..07F	Main Gameflow ? Details below : 
 |0xF690-0	    |||Set when a new game begins
 |0xF690-1	    |||
