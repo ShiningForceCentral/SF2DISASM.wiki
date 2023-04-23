@@ -12,6 +12,7 @@ A flag is indexed by its position in the list
 |0xF68E-2..0xF68F-5 |042..04D|0066..0077|Follower setups (Sarah+Chester, Peter, Oddler, Fairy, Sir Astral, Lemon, Kazin, Slade, Astral+King+Advisor, Luke, Zynk, Old Man)
 |0xF68F-6..0xF690-1 |04E..051|0078..0081|Main game setups (difficulty, new game)
 |0xF690-2..0xF690-7 |052..057|0082..0087|Follower setups (Frayja, King+Minister, Rohde)
+|0xF691-0..0xF695-7 |058..07F|0088..0127|Battle mechanics (save from battle, player decision, special enemies)
 |.|.|.|. 
 |0xF690-0	    |||set when a new game has begun
 |0xF690-1	    |||
