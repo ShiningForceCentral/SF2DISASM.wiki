@@ -108,15 +108,15 @@
 |0xFFB3E2              |ally battle sprite animation speed
 |0xFFB3E4              |ally battle sprite animation speed counter
 |0xFFB3E8              |class of current acting unit (during battle scene)
-|0xFFb402              |number of dead members ???
-|0xFFb406              |variables for current spell animation code
-|0xFFb56a              |potency of screen shake ???
-|0xFFb56d              |bitflags for battle sprite (1 = enemy battle sprite change frames)
-|0xFFb57a              |mystery word from battle sprite data ???
+|0xFFB402              |number of dead members ???
+|0xFFB406              |variables for current spell animation code
+|0xFFB56A              |potency of screen shake ???
+|0xFFB56D              |bitflags for battle sprite (1 = enemy battle sprite change frames)
+|0xFFB57A              |mystery word from battle sprite data ???
 |0xFFB582              |which battle background we're currently using
-|0xFFb584              |something to do with spell animation (current frame idx) ???
-|0xFFb58a              |list of dead members ???
-|0xFFb62a              |gold gained from skirmish ???
+|0xFFB584              |something to do with spell animation (current frame idx) ???
+|0xFFB58A              |list of dead members ???
+|0xFFB62A              |gold gained from skirmish ???
 |0xFFB62C              |amount of experience gained from action
 |0xFFB62E              |current action type; 0=attack, 1=magic, 02=item, 03=stay, 04=explode, 05=muddle, 06=laser
 |0xFFB630              |selected item/spell number for use
@@ -125,16 +125,16 @@
 |0xFFB636              |related to double/counter .... 00 = normal attack, 01 = double attack, 02 = counter attack
 |0xFFB638              |current spell idx in battle, for name/effect
 |0xFFB63A              |current spell level in battle, for name/effect
-|0xFFb63c              |current item idx in battle, for name/effect
+|0xFFB63C              |current item idx in battle, for name/effect
 |0xFFB63E              |number of targets reachable by current action from current position
 |0xFFB640              |number of party members in battle party (1 to 12)
 |0xFFB642              |number of party members not in battle party
 |0xFFB646              |holds current script number
 |0xFFB648|
 |0xFFB64A              |index of first ally in skirmish (FF if none)
-|0xFFb64b              |index of last ally in skirmish (FF if none)
+|0xFFB64B              |index of last ally in skirmish (FF if none)
 |0xFFB64C              |index of first enemy in skirmish (FF if none)
-|0xFFb64d              |index of last enemy in skirmish (FF if none)
+|0xFFB64D              |index of last enemy in skirmish (FF if none)
 |0xFFB64E              |index of current attacker in battle
 |0xFFB652              |indexes of currently available targets in battle / chosen targets during skirmish
 |0xFFB682              |indexes of party members currently in battle party
@@ -171,20 +171,20 @@
 |0xFFDEE1              |current song playing
 |0xFFDEE2              |previous songs
 |0xFFDEF0-0xFFDEF5       |related to various screen effects (fade, flash, tint) and their speed
-|0xFFdef7|
-|0xFFdef8              |what kind of action we're currently doing
-|0xFFdef9              |ticks of current second; increments RAM:df20 when hits 0x40
-|0xFFdefa              |pointers to common functions  ???
+|0xFFDEF7|
+|0xFFDEF8              |what kind of action we're currently doing
+|0xFFDEF9              |ticks of current second; increments RAM:df20 when hits 0x40
+|0xFFDEFA              |pointers to common functions  ???
 |0xFFDF20              |game playtime
 |0xFFDF4a              |current portrait palette ???
 |0xFFDFB0              |"random" value for determining AI/hit chance??
 |0xFFE800              |start of character data
 |0xFFEF00              |start of loaded monster data
 |0xFFF600              |gold (4 bytes)
-|0xfff604              |deals section contents (4 bits per item idx, number of that item idx in deals so up to 15 (f))
+|0xFFF604              |deals section contents (4 bits per item idx, number of that item idx in deals so up to 15 (f))
 |0xFFF644              |number of items in caravan
 |0xFFF646              |idxes of items in caravan (1 byte each, 7f for no item, 64 items)
-|0xFFF686-0xFFF702       |flags
+|0xFFF686-0xFFF705     |flags
 |0xFFF706              |camera lock x1
 |0xFFF707              |camera lock y1
 |0xFFF708              |camera lock x2
