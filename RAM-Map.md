@@ -85,12 +85,12 @@
 |0xFFB134              |number of items on page
 |0xFFB136              |current selection in member screen (absolute, refers to first entry)
 |0xFFB138              |current selection in member screen (relative)
-|0xFFB13f              |textbox state ??? (1 normally, 2 when animating in or out, 3 when displayed)
+|0xFFB13F              |textbox state ??? (1 normally, 2 when animating in or out, 3 when displayed)
 |0xFFB140              |1-byte slots containing the entity number of every PC
 |0xFFB160              |1-byte slots containing the entity number of loaded NPCs
 |0xFFB188              |music play in battle; 02=unpro, 03=promo, 05=enemy, 06=boss, 07=zeon
 |0xFFB18A              |currently moving battle entity
-|0xFFB18c              |currently moving battle entity's action (spell or item idx)
+|0xFFB18C              |currently moving battle entity's action (spell or item idx)
 |0xFFB19A              |whether or not camera has to move (00 or FF)
 |0xFFB1AC              |stores enemy targetting AI command for each monster
 |0xFFB1DC              |stores movement AI command for each monster
@@ -163,8 +163,8 @@
 |0xFFDE80              |loaded number
 |0xFFDE97              |player 1 state of buttons (80=start, 40=A, 20=C, 10=B, 8=right, 4=left, 2=down, 1=up)
 |0xFFDE98              |player 1 state of buttons (80=start, 40=A, 20=C, 10=B, 8=mode, 4=X, 2=Y, 1=Z)
-|0xFFDE9a              |player 2 state of buttons (80=start, 40=A, 20=C, 10=B, 8=right, 4=left, 2=down, 1=up)
-|0xFFDE9b              |player 2 state of buttons (80=start, 40=A, 20=C, 10=B, 8=mode, 4=X, 2=Y, 1=Z)
+|0xFFDE9A              |player 2 state of buttons (80=start, 40=A, 20=C, 10=B, 8=right, 4=left, 2=down, 1=up)
+|0xFFDE9B              |player 2 state of buttons (80=start, 40=A, 20=C, 10=B, 8=mode, 4=X, 2=Y, 1=Z)
 |0xFFDE9C              |first direction moved (same as above) if still moving (or holding move buttons)
 |0xFFDEA4              |value for "randomizing"
 |0xFFDEE0              |number of songs in stack
@@ -176,7 +176,7 @@
 |0xFFDEF9              |ticks of current second; increments RAM:df20 when hits 0x40
 |0xFFDEFA              |pointers to common functions  ???
 |0xFFDF20              |game playtime
-|0xFFDF4a              |current portrait palette ???
+|0xFFDF4A              |current portrait palette ???
 |0xFFDFB0              |"random" value for determining AI/hit chance??
 |0xFFE800              |start of character data
 |0xFFEF00              |start of loaded monster data
