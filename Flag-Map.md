@@ -29,13 +29,13 @@ A flag is indexed by its position in the list
 |0xF691-6	    |||battle region trigger 4
 |0xF691-7	    |||battle region trigger 5
 |0xF692-0	    |||battle region trigger 6
-|0xF692-2	    |||battle region trigger 7
-|0xF692-3	    |||battle region trigger 8
-|0xF692-4	    |||battle region trigger 9
-|0xF692-5	    |||battle region trigger 10
-|0xF692-6	    |||battle region trigger 11
-|0xF692-7	    |||battle region trigger 12
-|0xF692-8	    |||battle region trigger 13
+|0xF692-1	    |||battle region trigger 7
+|0xF692-2	    |||battle region trigger 8
+|0xF692-3	    |||battle region trigger 9
+|0xF692-4	    |||battle region trigger 10
+|0xF692-5	    |||battle region trigger 11
+|0xF692-6	    |||battle region trigger 12
+|0xF692-7	    |||battle region trigger 13
 |0xF693-0           |
 |0xF693-1           |
 |0xF693-2           |
