@@ -27,7 +27,7 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF6D1-0..0xF702-7 |258..3E7|0600..0999|Story events
 |0xF703-0..0xF705-7 |3E8..3FF|1000..1023|unused flags
 |.|.|.|. 
-||||**Details**|
+||||**Single flags**|
 |0xF690-0	    |||set when a new game has begun
 |0xF690-1	    |||
 |0xF690-2	    |||
