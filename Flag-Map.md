@@ -1,7 +1,8 @@
 ### Flag Map
 
-1 flag per bit from 0xF686 in RAM, stored from most significant bit to less significant one. 
-A flag is indexed by its position in the list
+All flags are stored from the address 0xF686 (=FFF686) to 0xF6B5 (=FFF6B5) in RAM. Each byte in memory is considered 8 bits.
+Each flag requires 1 bit of memory (RAM->Save State). All flags are therefore stored from most significant (=first) bit to less significant (=last=eighth) bit in each byte. The index of any flag is at the same time the bit address of this flag counted up from the first bit in the byte at the RAM address 0xFFF686. A flag is set, if the corresponding bit is 1.
+Example: As soon as you choose the difficulty HARD at the game start, the flag "difficulty 1" with the number 78 (in decimal) is set. 78 divided by 8 gives 9 remainder 6. To get the RAM addess of this flag add 9 bytes to 0xFFF686 (receive 0xFFF68F) and then add 6 bits (receive 0xFFF68F-6). If the byte at the adress 0xFFF68F was 00000000 before, setting the flag will change the byte to 00000010. As 00000010 is 2 in hex and decimal, setting the difficulty 1 flag means to add the hex value 2 to the previous byte value stored at the address 0xFFF68F.
 
 |Address in RAM        |Hex Index|Decimal Index|Description|
 |:---------------------|:--------|:------------|:----------|
