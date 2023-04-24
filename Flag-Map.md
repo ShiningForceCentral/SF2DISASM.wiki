@@ -12,9 +12,19 @@ A flag is indexed by its position in the list
 |0xF68E-2..0xF68F-5 |042..04D|0066..0077|Follower setups (Sarah+Chester, Peter, Oddler, Fairy, Sir Astral, Lemon, Kazin, Slade, Astral+King+Advisor, Luke, Zynk, Old Man)
 |0xF68F-6..0xF690-1 |04E..051|0078..0081|Main game setups (difficulty, new game)
 |0xF690-2..0xF690-7 |052..057|0082..0087|Follower setups (Frayja, King+Minister, Rohde)
-|0xF691-0..0xF695-7 |058..07F|0088..0127|Battle mechanics (save from battle, player decision, special enemies)
+|0xF691-0..0xF695-7 |058..07F|0088..0127|Battle mechanics (save from battle, player decision, battle region trigger, special enemies)
 |0xF696-0..0xF6A1-5 |080..0DD|0128..0221|Chest, barrel or vase emptied
 |0xF6A1-6..0xF6A5-7 |0DE..0FF|0222..0255|unused flags (for chests, barrels or vases ??)
+|0xF6A6-0..0xF6A9-0 |100..118|0256..0280|Map setup temp flags (usually used to skip some lines of talked entities)
+|0xF6A9-1..0xF6B5-7 |119..17F|0281..0383|unused flags (for Map setup temp flags ??)
+|0xF6B6-0..0xF6B6-1 |180..181|0384..0385|Jewel obtained
+|0xF6B6-2..0xF6B7-7 |182..18F|0386..0399|In battle cutscenes (region activated)
+|0xF6B8-0..0xF6BD-4 |190..1BC|0400..0444|Battle unlocked
+|0xF6BE-2..0xF6C3-6 |1C2..1EE|0450..0494|Before battle cutscene played
+|0xF6C4-4..0xF6CA-0 |1F4..220|0500..0544|Battle completed (=Start of after battle cutscene)
+|0xF6CA-1..0xF6D0-7 |221..257|0545..0599|unused flags
+|0xF6D1-0..0xF702-7 |258..3E7|0600..0999|Story events
+|0xF703-0..0xF705-7 |3E8..3FF|1000..1023|unused flags
 |.|.|.|. 
 |0xF690-0	    |||set when a new game has begun
 |0xF690-1	    |||
