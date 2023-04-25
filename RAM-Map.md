@@ -120,7 +120,7 @@
 |0xFFB62C              |amount of experience gained from action
 |0xFFB62E              |current action type; 0=attack, 1=magic, 02=item, 03=stay, 04=explode, 05=muddle, 06=laser
 |0xFFB630              |selected item/spell number for use
-|0xFFB632              |unit index targetted by item
+|0xFFB632              |unit index targeted by item
 |0xFFB634              |selected item slot to use (00 through 03)
 |0xFFB636              |related to double/counter .... 00 = normal attack, 01 = double attack, 02 = counter attack
 |0xFFB638              |current spell idx in battle, for name/effect
@@ -131,10 +131,10 @@
 |0xFFB642              |number of party members not in battle party
 |0xFFB646              |holds current script number
 |0xFFB648|
-|0xFFB64A              |index of first ally in skirmish (FF if none)
-|0xFFB64B              |index of last ally in skirmish (FF if none)
-|0xFFB64C              |index of first enemy in skirmish (FF if none)
-|0xFFB64D              |index of last enemy in skirmish (FF if none)
+|0xFFB64A              |index of first ally in current battle (FF if none)
+|0xFFB64B              |index of last ally in current battle (FF if none)
+|0xFFB64C              |index of first enemy in current battle  (FF if none)
+|0xFFB64D              |index of last enemy in current battle (FF if none)
 |0xFFB64E              |index of current attacker in battle
 |0xFFB652              |indexes of currently available targets in battle / chosen targets during skirmish
 |0xFFB682              |indexes of party members currently in battle party
@@ -175,16 +175,16 @@
 |0xFFDEF8              |what kind of action we're currently doing
 |0xFFDEF9              |ticks of current second; increments RAM:df20 when hits 0x40
 |0xFFDEFA              |pointers to common functions  ???
-|0xFFDF20              |game playtime
+|0xFFDF20              |game playtime in sec
 |0xFFDF4A              |current portrait palette ???
 |0xFFDFB0              |"random" value for determining AI/hit chance??
 |0xFFE800              |start of character data
-|0xFFEF00              |start of loaded monster data
+|0xFFEF00              |start of monster data loaded from current battle (20 monster slots, 56 bytes each)
 |0xFFF600              |current force gold (4 bytes)
-|0xFFF604              |deals section contents (4 bits per item idx, number of that item idx in deals so up to 15 (f))
+|0xFFF604              |deals section contents (4 bits per item idx, number of that item idx in deals up to 15 (f))
 |0xFFF644              |number of items in caravan
-|0xFFF646              |idxes of items in caravan (1 byte each, 7f for no item, 64 items)
-|0xFFF686-0xFFF705     |flags
+|0xFFF646              |indexes of items in caravan (1 byte each, 7f for no item, 64 items)
+|0xFFF686-0xFFF705     |flags (1023 slots, 1 bit each, set=1, not set=0)
 |0xFFF706              |camera lock x1
 |0xFFF707              |camera lock y1
 |0xFFF708              |camera lock x2
