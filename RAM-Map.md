@@ -116,7 +116,7 @@
 |0xFFB582              |which battle background we're currently using
 |0xFFB584              |something to do with spell animation (current frame idx) ???
 |0xFFB58A              |list of dead members ???
-|0xFFB62A              |gold gained from skirmish ???
+|0xFFB62A              |gold gained from previous battle action (2 bytes)
 |0xFFB62C              |amount of experience gained from action
 |0xFFB62E              |current action type; 0=attack, 1=magic, 02=item, 03=stay, 04=explode, 05=muddle, 06=laser
 |0xFFB630              |selected item/spell number for use
@@ -180,7 +180,7 @@
 |0xFFDFB0              |"random" value for determining AI/hit chance??
 |0xFFE800              |start of character data
 |0xFFEF00              |start of loaded monster data
-|0xFFF600              |gold (4 bytes)
+|0xFFF600              |current force gold (4 bytes)
 |0xFFF604              |deals section contents (4 bits per item idx, number of that item idx in deals so up to 15 (f))
 |0xFFF644              |number of items in caravan
 |0xFFF646              |idxes of items in caravan (1 byte each, 7f for no item, 64 items)
