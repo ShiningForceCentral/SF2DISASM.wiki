@@ -184,7 +184,7 @@
 |0xFFF604              |deals section contents (4 bits per item idx, number of that item idx in deals up to 15 (f))
 |0xFFF644              |number of items in caravan
 |0xFFF646              |indexes of items in caravan (1 byte each, 7f for no item, 64 items)
-|0xFFF686-0xFFF705     |flags (1023 slots, 1 bit each, set=1, not set=0)
+|0xFFF686-0xFFF705     |flags (1024 slots, 1 bit each, set=1, not set=0)
 |0xFFF706              |camera lock x1
 |0xFFF707              |camera lock y1
 |0xFFF708              |camera lock x2
