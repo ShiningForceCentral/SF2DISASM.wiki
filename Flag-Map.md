@@ -16,7 +16,7 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF691-0..0xF695-7 |058..07F|0088..0127|Battle mechanics (21 flags unused)
 |0xF696-0..0xF6A1-5 |080..0DD|0128..0221|Chest, barrel or vase has been emptied (2 flags unused)
 |0xF6A1-6..0xF6A5-7 |0DE..0FF|0222..0255|unused flags (= 34 potential flags for chests, barrels or vases)
-|0xF6A6-0..0xF6A9-0 |100..118|0256..0280|Map setup temp flags (used to skip dialogue lines; cleared when entering a new map; 14 unused flags)
+|0xF6A6-0..0xF6A9-0 |100..118|0256..0280|Map setup temp flags (used to skip dialogue lines; cleared when entering a new map; 14 flags unused)
 |0xF6A9-1..0xF6B5-7 |119..17F|0281..0383|unused flags (= 103 potential temp flags for map setups)
 |0xF6B6-0..0xF6B6-1 |180..181|0384..0385|Jewel has been obtained
 |0xF6B6-2..0xF6B7-7 |182..18F|0386..0399|In battle cutscene has played (region activated; 10 unused flags)
