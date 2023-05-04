@@ -275,3 +275,72 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |.|.|.|.
 |0xF6A9-1..0xF6B5-7|119..17F|0281..0383|unused flags (= 103 potential temp flags for Map setups)
 |.|.|.|.
+|0xF6B6-0|0180|0384|Jewel of Light has been obtained
+|0xF6B6-1|0181|0385|Jewel of Evil has been obtained
+|.|.|.|.
+|0xF6B6-2|0182|0386|Jaro has switched sides during battle 32
+|0xF6B6-3|0183|0387|First set of floor tiles has disappeared in the Oddeye battle 40
+|0xF6B6-4|0184|0388|Second set of floor tiles has disappeared in the Oddeye battle 40
+|0xF6B6-5|0185|0389|unused flag
+|0xF6B6-6|0186|0390|unused flag
+|0xF6B6-7|0187|0391|unused flag
+|0xF6B7-0|0188|0392|unused flag
+|0xF6B7-1|0189|0393|unused flag
+|0xF6B7-2|018A|0394|unused flag
+|0xF6B7-3|018B|0395|unused flag
+|0xF6B7-4|018C|0396|unused flag
+|0xF6B7-5|018D|0397|unused flag
+|0xF6B7-6|018E|0398|unused flag
+|0xF6B7-7|018F|0399|The game has been first time saved (in church by player or automatically after first battle's cutscene)
+|.|.|.|.
+|0xF6B8-0|0190|0400|Battle 0 unlocked (cleared after completing the battle)
+|0xF6B8-1|0191|0401|Battle 1 unlocked (cleared after completing the battle)
+|0xF6B8-2|0192|0402|Battle 2 unlocked (cleared after completing the battle)
+|0xF6B8-3|0193|0403|Battle 3 unlocked (cleared after completing the battle)
+|0xF6B8-4|0194|0404|Battle 4 unlocked (cleared after completing the battle)
+|0xF6B8-5|0195|0405|Battle 5 unlocked (cleared after completing the battle)
+|0xF6B8-6|0196|0406|Battle 6 unlocked (cleared after completing the battle)
+|0xF6B8-7|0197|0407|Battle 7 unlocked (cleared after completing the battle)
+|0xF6B9-0|0198|0408|Battle 8 unlocked (cleared after completing the battle)
+|0xF6B9-1|0199|0409|Battle 9 unlocked (cleared after completing the battle)
+|0xF6B9-2|019A|0410|Battle 10 unlocked (cleared after completing the battle)
+|0xF6B9-3|019B|0411|Battle 11 unlocked (cleared after completing the battle)
+|0xF6B9-4|019C|0412|Battle 12 unlocked (cleared after completing the battle)
+|0xF6B9-5|019D|0413|Battle 13 unlocked (cleared after completing the battle)
+|0xF6B9-6|019E|0414|Battle 14 unlocked (cleared after completing the battle)
+|0xF6B9-7|019F|0415|Battle 15 unlocked (cleared after completing the battle)
+|0xF6BA-0|01A0|0416|Battle 16 unlocked (cleared after completing the battle)
+|0xF6BA-1|01A1|0417|Battle 17 unlocked (cleared after completing the battle)
+|0xF6BA-2|01A2|0418|Battle 18 unlocked (cleared after completing the battle)
+|0xF6BA-3|01A3|0419|Battle 19 unlocked (cleared after completing the battle)
+|0xF6BA-4|01A4|0420|Battle 20 unlocked (cleared after completing the battle)
+|0xF6BA-5|01A5|0421|Battle 21 unlocked (cleared after completing the battle)
+|0xF6BA-6|01A6|0422|Battle 22 unlocked (cleared after completing the battle)
+|0xF6BA-7|01A7|0423|Battle 23 unlocked (cleared after completing the battle)
+|0xF6BB-0|01A8|0424|Battle 24 unlocked (cleared after completing the battle)
+|0xF6BB-1|01A9|0425|Battle 25 unlocked (cleared after completing the battle)
+|0xF6BB-2|01AA|0426|Battle 26 unlocked (cleared after completing the battle)
+|0xF6BB-3|01AB|0427|Battle 27 unlocked (cleared after completing the battle)
+|0xF6BB-4|01AC|0428|Battle 28 unlocked (cleared after completing the battle)
+|0xF6BB-5|01AD|0429|Battle 29 unlocked (cleared after completing the battle)
+|0xF6BB-6|01AE|0430|Battle 30 unlocked (cleared after completing the battle)
+|0xF6BB-7|01AF|0431|Battle 31 unlocked (cleared after completing the battle)
+|0xF6BC-0|01B0|0432|Battle 32 unlocked (cleared after completing the battle)
+|0xF6BC-1|01B1|0433|Battle 33 unlocked (cleared after completing the battle)
+|0xF6BC-2|01B2|0434|Battle 34 unlocked (cleared after completing the battle)
+|0xF6BC-3|01B3|0435|Battle 35 unlocked (cleared after completing the battle)
+|0xF6BC-4|01B4|0436|Battle 36 unlocked (cleared after completing the battle)
+|0xF6BC-5|01B5|0437|Battle 37 unlocked (cleared after completing the battle)
+|0xF6BC-6|01B6|0438|Battle 38 unlocked (cleared after completing the battle)
+|0xF6BC-7|01B7|0439|Battle 39 unlocked (cleared after completing the battle)
+|0xF6BD-0|01B8|0440|Battle 40 unlocked (cleared after completing the battle)
+|0xF6BD-1|01B9|0441|Battle 41 unlocked (cleared after completing the battle)
+|0xF6BD-2|01BA|0442|Battle 42 unlocked (cleared after completing the battle)
+|0xF6BD-3|01BB|0443|Battle 43 unlocked (cleared after completing the battle)
+|0xF6BD-4|01BC|0444|Battle 44 unlocked (cleared after completing the battle)
+|0xF6BD-5|01BD|0445|unused flag (= potential flag to unlock another battle)
+|0xF6BD-6|01BE|0446|unused flag (= potential flag to unlock another battle)
+|0xF6BD-7|01BF|0447|unused flag (= potential flag to unlock another battle)
+|0xF6BE-0|01C0|0448|unused flag (= potential flag to unlock another battle)
+|0xF6BE-1|01C1|0449|unused flag (= potential flag to unlock another battle)
+|.|.|.|.
