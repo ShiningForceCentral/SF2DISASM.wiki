@@ -23,7 +23,7 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF6B8-0..0xF6BE-1 |190..1C1|0400..0449|Battle has been unlocked (cleared after completing the battle; 5 flags unused)
 |0xF6BE-2..0xF6C4-3 |1C2..1F3|0450..0499|Intro cutscene of battle has played (5 flags unused)
 |0xF6C4-4..0xF6CA-5 |1F4..225|0500..0549|Battle has been completed (= start of after battle cutscene; 5 flags unused)
-|0xF6CA_6..0xF6D0_7 |226..257|0550..0599|unused flags (= 50 potential battle flags)
+|0xF6CA-6..0xF6D0-7 |226..257|0550..0599|unused flags (= 50 potential battle flags)
 |0xF6D1-0..0xF702-7 |258..3E7|0600..0999|Story events have taken place
 |0xF703-0..0xF705-7 |3E8..3FF|1000..1023|unused flags
 |.|.|.|. 
@@ -343,4 +343,55 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF6BD-7|01BF|0447|unused flag (= potential flag to unlock another battle)
 |0xF6BE-0|01C0|0448|unused flag (= potential flag to unlock another battle)
 |0xF6BE-1|01C1|0449|unused flag (= potential flag to unlock another battle)
+|.|.|.|.
+|0xF6BE-2|01C2|0450|Intro cutscene of Battle 0 (= All Bosses Bonus Battle) has played
+|0xF6BE-3|01C3|0451|Intro cutscene of Battle 1 has played
+|0xF6BE-4|01C4|0452|Intro cutscene of Battle 2 has played
+|0xF6BE-5|01C5|0453|Intro cutscene of Battle 3 has played
+|0xF6BE-6|01C6|0454|Intro cutscene of Battle 4 has played
+|0xF6BE-7|01C7|0455|Intro cutscene of Battle 5 has played
+|0xF6BF-0|01C8|0456|Intro cutscene of Battle 6 has played
+|0xF6BF-1|01C9|0457|Intro cutscene of Battle 7 has played
+|0xF6BF-2|01CA|0458|Intro cutscene of Battle 8 has played
+|0xF6BF-3|01CB|0459|Intro cutscene of Battle 9 has played
+|0xF6BF-4|01CC|0460|Intro cutscene of Battle 10 has played
+|0xF6BF-5|01CD|0461|Intro cutscene of Battle 11 has played
+|0xF6BF-6|01CE|0462|Intro cutscene of Battle 12 has played
+|0xF6BF-7|01CF|0463|Intro cutscene of Battle 13 has played
+|0xF6C0-0|01D0|0464|Intro cutscene of Battle 14 has played
+|0xF6C0-1|01D1|0465|Intro cutscene of Battle 15 has played
+|0xF6C0-2|01D2|0466|Intro cutscene of Battle 16 has played
+|0xF6C0-3|01D3|0467|Intro cutscene of Battle 17 has played
+|0xF6C0-4|01D4|0468|Intro cutscene of Battle 18 has played
+|0xF6C0-5|01D5|0469|Intro cutscene of Battle 19 has played
+|0xF6C0-6|01D6|0470|Intro cutscene of Battle 20 has played
+|0xF6C0-7|01D7|0471|Intro cutscene of Battle 21 has played
+|0xF6C1-0|01D8|0472|Intro cutscene of Battle 22 has played
+|0xF6C1-1|01D9|0473|Intro cutscene of Battle 23 has played
+|0xF6C1-2|01DA|0474|Intro cutscene of Battle 24 has played
+|0xF6C1-3|01DB|0475|Intro cutscene of Battle 25 has played
+|0xF6C1-4|01DC|0476|Intro cutscene of Battle 26 has played
+|0xF6C1-5|01DD|0477|Intro cutscene of Battle 27 has played
+|0xF6C1-6|01DE|0478|Intro cutscene of Battle 28 has played
+|0xF6C1-7|01DF|0479|Intro cutscene of Battle 29 has played
+|0xF6C2-0|01E0|0480|Intro cutscene of Battle 30 has played
+|0xF6C2-1|01E1|0481|Intro cutscene of Battle 31 has played
+|0xF6C2-2|01E2|0482|Intro cutscene of Battle 32 has played
+|0xF6C2-3|01E3|0483|Intro cutscene of Battle 33 has played
+|0xF6C2-4|01E4|0484|Intro cutscene of Battle 34 has played
+|0xF6C2-5|01E5|0485|Intro cutscene of Battle 35 has played
+|0xF6C2-6|01E6|0486|Intro cutscene of Battle 36 has played
+|0xF6C2-7|01E7|0487|Intro cutscene of Battle 37 has played
+|0xF6C3-0|01E8|0488|Intro cutscene of Battle 38 has played
+|0xF6C3-1|01E9|0489|Intro cutscene of Battle 39 has played
+|0xF6C3-2|01EA|0490|Intro cutscene of Battle 40 has played
+|0xF6C3-3|01EB|0491|Intro cutscene of Battle 41 has played
+|0xF6C3-4|01EC|0492|Intro cutscene of Battle 42 has played
+|0xF6C3-5|01ED|0493|Intro cutscene of Battle 43 has played
+|0xF6C3-6|01EE|0494|Intro cutscene of Battle 44 (=Fairy Woods Secret Battle) has played
+|0xF6C3-7|01EF|0495|unused flag (= potential flag to play intro cutscene of another battle)
+|0xF6C4-0|01F0|0496|unused flag (= potential flag to play intro cutscene of another battle)
+|0xF6C4-1|01F1|0497|unused flag (= potential flag to play intro cutscene of another battle)
+|0xF6C4-2|01F2|0498|unused flag (= potential flag to play intro cutscene of another battle)
+|0xF6C4-3|01F3|0499|unused flag (= potential flag to play intro cutscene of another battle)
 |.|.|.|.
