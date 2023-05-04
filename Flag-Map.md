@@ -448,3 +448,104 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |.|.|.|.
 |0xF6CA-6..0xF6D0-7|226..257|0550..0599|unused flags (= 50 potential battle flags)
 |.|.|.|.
+|0xF6D1-0|0258|0600|Bowie has agreed to go into Granseal Castle
+|0xF6D1-1|0259|0601|Bowie has been intercepted by his mother going downstairs
+|0xF6D1-2|025A|0602|Bowie has talked to Astral a second time in school basement
+|0xF6D1-3|025B|0603|Messenger scene has played in school and Bowie disagreed to go into Granseal Castle
+|0xF6D1-4|025C|0604|The guards have allowed Bowie into Granseal Castle
+|0xF6D1-5|025D|0605|Cutscene in King's bedroom has played and Astral has left the room
+|0xF6D1-6|025E|0606|unused flag
+|0xF6D1-7|025F|0607|Bowie has talked to Astral about going to the Ancient Tower and disagreed
+|0xF6D2-0|0260|0608|Bowie has agreed to go to the Ancient Tower with Astral
+|0xF6D2-1|0261|0609|Astral has exorcised the Gizmo out of King Granseal
+|0xF6D2-2|0262|0610|Bowie has agreed to go to see Hawel according to the royal order
+|0xF6D2-3|0263|0611|Bowie has awakened in Galam's jail (The flag 663 mustn't be set before!; also the Galam Drawbridge has been lowered)
+|0xF6D2-4|0264|0612|Cutscene at Hawel's house has played
+|0xF6D2-5|0265|0613|unused flag
+|0xF6D2-6|0266|0614|unused flag
+|0xF6D2-7|0267|0615|unused flag
+|0xF6D3-0|0268|0616|unused flag
+|0xF6D3-1|0269|0617|unused flag
+|0xF6D3-2|026A|0618|unused flag
+|0xF6D3-3|026B|0619|unused flag
+|0xF6D3-4|026C|0620|Astral has talked Lemon into heading to the Ancient Tower, because King Galam lied about the war
+|0xF6D3-5|026D|0621|King Granseal and his Minister have decided to accompany Bowie to the tower
+|0xF6D3-6|026E|0622|Astral has ordered Bowie to escape from Granseal Castle
+|0xF6D3-7|026F|0623|Astral has noticed that everyone left Granseal Castle safely
+|0xF6D4-0|0270|0624|Waiting soldiers have been fallen into a huge chasm in front of Granseal Castle
+|0xF6D4-1|0271|0625|unused flag
+|0xF6D4-2|0272|0626|unused flag
+|0xF6D4-3|0273|0627|unused flag
+|0xF6D4-4|0274|0628|unused flag
+|0xF6D4-5|0275|0629|unused flag
+|0xF6D4-6|0276|0630|unused flag
+|0xF6D4-7|0277|0631|unused flag
+|0xF6D5-0|0278|0632|unused flag
+|0xF6D5-1|0279|0633|unused flag
+|0xF6D5-2|027A|0634|unused flag
+|0xF6D5-3|027B|0635|unused flag
+|0xF6D5-4|027C|0636|unused flag
+|0xF6D5-5|027D|0637|unused flag
+|0xF6D5-6|027E|0638|unused flag
+|0xF6D5-7|027F|0639|unused flag
+|0xF6D6-0|0280|0640|King Galam has kidnapped the Princess and Bowie has snatched the Jewel of Evil from him (cleared after leaving the port by ship; also the map Granseal has switched to map Granseal earthquake)
+|0xF6D6-1|0281|0641|unused flag
+|0xF6D6-2|0282|0642|unused flag
+|0xF6D6-3|0283|0643|unused flag
+|0xF6D6-4|0284|0644|unused flag
+|0xF6D6-5|0285|0645|unused flag
+|0xF6D6-6|0286|0646|unused flag
+|0xF6D6-7|0287|0647|unused flag
+|0xF6D7-0|0288|0648|unused flag
+|0xF6D7-1|0289|0649|unused flag
+|0xF6D7-2|028A|0650|The historian Hawel has told Bowie that Granseal is lost because of the broken seal and then has died in his house from his injuries
+|0xF6D7-3|028B|0651|unused flag
+|0xF6D7-4|028C|0652|unused flag
+|0xF6D7-5|028D|0653|unused flag
+|0xF6D7-6|028E|0654|unused flag
+|0xF6D7-7|028F|0655|unused flag
+|0xF6D8-0|0290|0656|unused flag
+|0xF6D8-1|0291|0657|unused flag
+|0xF6D8-2|0292|0658|unused flag
+|0xF6D8-3|0293|0659|unused flag
+|0xF6D8-4|0294|0660|Bowie has woken up in a cell in Galam's jail
+|0xF6D8-5|0295|0661|Slade has unlocked the cell doors in Galam's jail and Sarah has accused him of the momentous theft of the jewels
+|0xF6D8-6|0296|0662|Bowie has tried to go upstairs in Galam's jail and Slade opened the secret tunnel
+|0xF6D8-7|0297|0663|King Galam and Lemon have left Galam with their army to wage war against Granseal
+|0xF6D9-0|0298|0664|Galam guards have catched Bowie and his force sneaking around in the Castle (before battle 5)
+|0xF6D9-1|0299|0665|unused flag
+|0xF6D9-2|029A|0666|unused flag
+|0xF6D9-3|029B|0667|unused flag
+|0xF6D9-4|029C|0668|unused flag
+|0xF6D9-5|029D|0669|unused flag
+|0xF6D9-6|029E|0670|unused flag
+|0xF6D9-7|029F|0671|unused flag
+|0xF6DA-0|02A0|0672|unused flag
+|0xF6DA-1|02A1|0673|unused flag
+|0xF6DA-2|02A2|0674|unused flag
+|0xF6DA-3|02A3|0675|unused flag
+|0xF6DA-4|02A4|0676|unused flag
+|0xF6DA-5|02A5|0677|unused flag
+|0xF6DA-6|02A6|0678|unused flag
+|0xF6DA-7|02A7|0679|unused flag
+|0xF6DB-0|02A8|0680|unused flag
+|0xF6DB-1|02A9|0681|unused flag
+|0xF6DB-2|02AA|0682|unused flag
+|0xF6DB-3|02AB|0683|unused flag
+|0xF6DB-4|02AC|0684|unused flag
+|0xF6DB-5|02AD|0685|unused flag
+|0xF6DB-6|02AE|0686|unused flag
+|0xF6DB-7|02AF|0687|unused flag
+|0xF6DC-0|02B0|0688|unused flag
+|0xF6DC-1|02B1|0689|unused flag
+|0xF6DC-2|02B2|0690|unused flag 
+|0xF6DC-3|02B3|0691|unused flag
+|0xF6DC-4|02B4|0692|unused flag
+|0xF6DC-5|02B5|0693|unused flag
+|0xF6DC-6|02B6|0694|unused flag
+|0xF6DC-7|02B7|0695|unused flag
+|0xF6DD-0|02B0|0696|unused flag
+|0xF6DD-1|02B0|0697|unused flag
+|0xF6DD-2|02B0|0698|unused flag
+|0xF6DD-3|02B0|0699|unused flag
+|.|.|.|.
