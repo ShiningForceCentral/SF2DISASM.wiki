@@ -23,7 +23,7 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF6B8-0..0xF6BE-1 |190..1C1|0400..0449|Battle has been unlocked (cleared after completing the battle; 5 flags unused)
 |0xF6BE-2..0xF6C4-3 |1C2..1F3|0450..0499|Intro cutscene of battle has played (5 flags unused)
 |0xF6C4-4..0xF6CA-5 |1F4..225|0500..0549|Battle has been completed (= start of after battle cutscene; 5 flags unused)
-|0xF6CA+6..0xF6D0+7 |226..257|0550..0599|unused flags (= 50 potential battle flags)
+|0xF6CA_6..0xF6D0_7 |226..257|0550..0599|unused flags (= 50 potential battle flags)
 |0xF6D1-0..0xF702-7 |258..3E7|0600..0999|Story events have taken place
 |0xF703-0..0xF705-7 |3E8..3FF|1000..1023|unused flags
 |.|.|.|. 
