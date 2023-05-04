@@ -112,7 +112,7 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |.|.|.|.
 |0xF68F-6|004E|0078|Difficulty 1 has been set on witch screen (used for Hard and Ouch)
 |0xF68F-7|004F|0079|Difficulty 2 has been set on witch screen (used for Super and Ouch)
-|0xF690-0|0050|0080|A new map has been loaded (e.g. when a new game has begun; cleared after ordering a weapon at the Dwarven Blacksmith in order to force Bowie to leave the Dwarf Village after ordering a new weapon)
+|0xF690-0|0050|0080|A new map has been loaded (e.g. when a new game has begun; cleared after ordering a weapon at the Dwarven Blacksmith in order to force Bowie to leave the Dwarven Village)
 |0xF690-1|0051|0081|unused flag
 |.|.|.|.
 |0xF690-2|0052|0082|Frayja is a follower
