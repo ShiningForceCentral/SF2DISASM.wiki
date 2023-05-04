@@ -395,3 +395,56 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF6C4-2|01F2|0498|unused flag (= potential flag to play intro cutscene of another battle)
 |0xF6C4-3|01F3|0499|unused flag (= potential flag to play intro cutscene of another battle)
 |.|.|.|.
+|0xF6C4-4|01F4|0500|Battle 0 has been completed
+|0xF6C4-5|01F5|0501|Battle 1 has been completed
+|0xF6C4-6|01F6|0502|Battle 2 has been completed
+|0xF6C4-7|01F7|0503|Battle 3 has been completed
+|0xF6C5-0|01F8|0504|Battle 4 has been completed
+|0xF6C5-1|01F9|0505|Battle 5 has been completed
+|0xF6C5-2|01FA|0506|Battle 6 has been completed (also the entrance to the basement of the Ancient Tower has been opened)
+|0xF6C5-3|01FB|0507|Battle 7 has been completed
+|0xF6C5-4|01FC|0508|Battle 8 has been completed (also the whole village of Granseal has sunk into a huge crater (Arc Valley) and a statue of a devil's head has appeared nearby)
+|0xF6C5-5|01FD|0509|Battle 9 has been completed
+|0xF6C5-6|01FE|0510|Battle 10 has been completed
+|0xF6C5-7|01FF|0511|Battle 11 has been completed
+|0xF6C6-0|0200|0512|Battle 12 has been completed
+|0xF6C6-1|0201|0513|Battle 13 has been completed
+|0xF6C6-2|0202|0514|Battle 14 has been completed
+|0xF6C6-3|0203|0515|Battle 15 has been completed
+|0xF6C6-4|0204|0516|Battle 16 has been completed
+|0xF6C6-5|0205|0517|Battle 17 has been completed
+|0xF6C6-6|0206|0518|Battle 18 has been completed
+|0xF6C6-7|0207|0519|Battle 19 has been completed
+|0xF6C7-0|0208|0520|Battle 20 has been completed
+|0xF6C7-1|0209|0521|Battle 21 has been completed
+|0xF6C7-2|020A|0522|Battle 22 has been completed (also a chest with the cotton balloon in it has appeared on the chessboard)
+|0xF6C7-3|020B|0523|Battle 23 has been completed
+|0xF6C7-4|020C|0524|Battle 24 has been completed
+|0xF6C7-5|020D|0525|Battle 25 has been completed
+|0xF6C7-6|020E|0526|Battle 26 has been completed
+|0xF6C7-7|020F|0527|Battle 27 has been completed
+|0xF6C8-0|0210|0528|Battle 28 has been completed
+|0xF6C8-1|0211|0529|Battle 29 has been completed
+|0xF6C8-2|0212|0530|Battle 30 has been completed (also the overworld map around Pacalon has switched from dry to wet; the Pacalon Village map has got puddles)
+|0xF6C8-3|0213|0531|Battle 31 has been completed
+|0xF6C8-4|0214|0532|Battle 32 has been completed
+|0xF6C8-5|0215|0533|Battle 33 has been completed
+|0xF6C8-6|0216|0534|Battle 34 has been completed
+|0xF6C8-7|0217|0535|Battle 35 has been completed
+|0xF6C9-0|0218|0536|Battle 36 has been completed
+|0xF6C9-1|0219|0537|Battle 37 has been completed
+|0xF6C9-2|021A|0538|Battle 38 has been completed
+|0xF6C9-3|021B|0539|Battle 39 has been completed
+|0xF6C9-4|021C|0540|Battle 40 has been completed
+|0xF6C9-5|021D|0541|Battle 41 has been completed
+|0xF6C9-6|021E|0542|Battle 42 has been completed (also Zeon has opened the back wall of the Ancient tower to the Arc Valley)
+|0xF6C9-7|021F|0543|Battle 43 has been completed
+|0xF6CA-0|0220|0544|Battle 44 has been completed (cleared after leaving the battle field)
+|0xF6CA-1|0221|0545|unused flag (= potential flag to complete another battle)
+|0xF6CA-2|0222|0546|unused flag (= potential flag to complete another battle)
+|0xF6CA-3|0223|0547|unused flag (= potential flag to complete another battle)
+|0xF6CA-4|0224|0548|unused flag (= potential flag to complete another battle)
+|0xF6CA-5|0225|0549|unused flag (= potential flag to complete another battle)
+|.|.|.|.
+|0xF6CA-6..0xF6D0-7|226..257|0550..0599|unused flags (= 50 potential battle flags)
+|.|.|.|.
