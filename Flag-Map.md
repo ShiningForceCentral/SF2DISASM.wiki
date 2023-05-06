@@ -648,3 +648,51 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF6E9-5|031D|0797|unused flag
 |0xF6E9-6|031E|0798|Bowie has talked to Rohde in Hassan not having the Achilles Sword                     
 |0xF6E9-7|031F|0799|Bowie has agreed at King Bedoe to kill Zeon
+|0xF6EA-0|0320|0800|The merchant of Ketto has run to his store
+|0xF6EA-1|0321|0801|Zalbard has taunted Bowie from the inside of Mitula's Shrine
+|0xF6EA-2|0322|0802|The Evil Spirit cutscene has played in the basement of Creed's Mansion (also some buildings in New Granseal have been finished)
+|0xF6EA-3|0323|0803|Bowie's force has returned to New Granseal from Creed's Mansion and was greeted by a soldier near the Castle
+|0xF6EA-4|0324|0804|The dwarf near the Weapon Shop in New Granseal has given Bowie Dynamite after returning from Creed and Dwarven Mine
+|0xF6EA-5|0325|0805|Astral has joined the force as an adviser after returning to New Granseal from Creed's Mansion
+|0xF6EA-6|0326|0806|Janet has joined the force at the entrance of New Granseal after returning from Creed's Mansion
+|0xF6EA-7|0327|0807|unused flag
+|0xF6EB-0|0328|0808|unused flag
+|0xF6EB-1|0329|0809|unused flag
+|0xF6EB-2|032A|0810|Bowie has spoken to the shivering and hungry centaur at Pacalon Castle
+|0xF6EB-3|032B|0811|Frayja has asked Bowie before battle 31 in Pacalon if he could accompany him to Moun
+|0xF6EB-4|032C|0812|unused flag
+|0xF6EB-5|032D|0813|unused flag
+|0xF6EB-6|032E|0814|unused flag
+|0xF6EB-7|032F|0815|unused flag
+|0xF6EC-0|0330|0816|unused flag
+|0xF6EC-1|0331|0817|unused flag
+|0xF6EC-2|0332|0818|unused flag
+|0xF6EC-3|0333|0819|unused flag
+|0xF6EC-4|0334|0820|Skreech's join scene has played in Tristan before Bowie has left the village
+|0xF6EC-5|0335|0821|unused flag
+|0xF6EC-6|0336|0822|unused flag
+|0xF6EC-7|0337|0823|unused flag
+|0xF6ED-0|0338|0824|unused flag
+|0xF6ED-1|0339|0825|unused flag
+|0xF6ED-2|033A|0826|unused flag
+|0xF6ED-3|033B|0827|unused flag
+|0xF6ED-4|033C|0828|unused flag
+|0xF6ED-5|033D|0829|unused flag
+|0xF6ED-6|033E|0830|Gyan's join scene in the underground of Moun has taken place
+|0xF6ED-7|033F|0831|Frayja has opened the gate of Moun and has forced his way into the party just before the battle 33 in Moun has begun
+|0xF6EE-0|0340|0832|Bowie has talked to the painter in Moun for the first time
+|0xF6EE-1|0341|0833|The cutscene "Zynk under the rock" after winning the battle in Moun has played (also the rock to the left of the church has been removed, revealing access to Moun underground)
+|0xF6EE-2|0342|0834|Bowie has made the Arm of Golem appear in Moun
+|0xF6EE-3|0343|0835|Bowie has picked up the Arm of Golem in Moun
+|0xF6EE-4|0344|0836|Zynk has stopped Bowie as he wanted to leave the Moun underground
+|0xF6EE-5|0345|0837|unused flag
+|0xF6EE-6|0346|0838|unused flag
+|0xF6EE-7|0347|0839|unused flag
+|0xF6EF-0|0348|0840|The door to Mitula's Shrine has been opened
+|0xF6EF-1|0349|0841|Taya's join scene has played inside Mitula's Shrine
+|0xF6EF-2|034A|0842|unused flag
+|0xF6EF-3|034B|0843|unused flag
+|0xF6EF-4|034C|0844|unused flag
+|0xF6EF-5|034D|0845|unused flag
+|0xF6EF-6|034E|0846|unused flag
+|0xF6EF-7|034F|0847|unused flag
