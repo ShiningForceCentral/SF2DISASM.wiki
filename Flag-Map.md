@@ -768,3 +768,84 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF6F8-5|0395|0917|unused flag
 |0xF6F8-6|0396|0918|unused flag
 |0xF6F8-7|0397|0919|unused flag
+|0xF6F9-0|0398|0920|Zeon has given Geshp one last chance to kill Bowie, while Bowie was entering the Galam Drawbridge area
+|0xF6F9-1|0399|0921|Zynk has left Bowie at the Galam Drawbridge for Roft, because he was worried about Petro's health (Zynk has to be a follower in order to trigger this event!)
+|0xF6F9-2|039A|0922|unused flag
+|0xF6F9-3|039B|0923|unused flag
+|0xF6F9-4|039C|0924|unused flag
+|0xF6F9-5|039D|0925|unused flag
+|0xF6F9-6|039E|0926|unused flag
+|0xF6F9-7|039F|0927|unused flag
+|0xF6FA-0|03A0|0928|unused flag
+|0xF6FA-1|03A1|0929|unused flag
+|0xF6FA-2|03A2|0930|Bowie has opened the Devil's Head near the Ancient Tower with the Force Sword
+|0xF6FA-3|03A3|0931|unused flag
+|0xF6FA-4|03A4|0932|unused flag
+|0xF6FA-5|03A5|0933|unused flag
+|0xF6FA-6|03A6|0934|unused flag
+|0xF6FA-7|03A7|0935|unused flag
+|0xF6FB-0|03A8|0936|unused flag
+|0xF6FB-1|03A9|0937|unused flag
+|0xF6FB-2|03AA|0938|unused flag
+|0xF6FB-3|03AB|0939|unused flag
+|0xF6FB-4|03AC|0940|Bowie has played the piano in Yeel after battle 38 against Geshp and this event has opened the entrance to the basement in Yeel's church
+|0xF6FB-5|03AD|0941|Chaz and the priest have went downstairs in Yeel's church
+|0xF6FB-6|03AE|0942|Chaz has found nothing about the Holy Sword in his books in underground Yeel
+|0xF6FB-7|03AF|0943|unused flag
+|0xF6FC-0|03B0|0944|Lemon has jumped off the cliff in Yeel
+|0xF6FC-1|03B1|0945|Bowie has recruited Lemon in Yeel
+|0xF6FC-2|03B2|0946|unused flag
+|0xF6FC-3|03B3|0947|unused flag
+|0xF6FC-4|03B4|0948|unused flag
+|0xF6FC-5|03B5|0949|unused flag
+|0xF6FC-6|03B6|0950|unused flag
+|0xF6FC-7|03B7|0951|unused flag
+|0xF6FD-0|03B8|0952|unused flag
+|0xF6FD-1|03B9|0953|unused flag
+|0xF6FD-2|03BA|0954|unused flag
+|0xF6FD-3|03BB|0955|unused flag
+|0xF6FD-4|03BC|0956|unused flag
+|0xF6FD-5|03BD|0957|unused flag
+|0xF6FD-6|03BE|0958|unused flag
+|0xF6FD-7|03BF|0959|unused flag
+|0xF6FE-0|03C0|0960|unused flag
+|0xF6FE-1|03C1|0961|unused flag
+|0xF6FE-2|03C2|0962|unused flag
+|0xF6FE-3|03C3|0963|unused flag
+|0xF6FE-4|03C4|0964|unused flag
+|0xF6FE-5|03C5|0965|unused flag
+|0xF6FE-6|03C6|0966|unused flag
+|0xF6FE-7|03C7|0967|unused flag
+|0xF6FF-0|03C8|0968|unused flag
+|0xF6FF-1|03C9|0969|unused flag
+|0xF6FF-2|03CA|0970|unused flag
+|0xF6FF-3|03CB|0971|unused flag
+|0xF6FF-4|03CC|0972|unused flag
+|0xF6FF-5|03CD|0973|unused flag
+|0xF6FF-6|03CE|0974|unused flag
+|0xF6FF-7|03CF|0975|unused flag
+|0xF700-0|03D0|0976|unused flag
+|0xF700-1|03D1|0977|unused flag
+|0xF700-2|03D2|0978|unused flag
+|0xF700-3|03D3|0979|unused flag
+|0xF700-4|03D4|0980|unused flag
+|0xF700-5|03D5|0981|Two years after beating Zeon Bowie has agreed to go with his friends and Sir Astral to Granseal Castle
+|0xF700-6|03D6|0982|The princess has recovered from poison and it was decided in Granseal Castle that Bowie has to kiss her awake
+|0xF700-7|03D7|0983|Granseal's Minister has expressed his respect for Bowie's heroic deeds and has wished for him to rule the kingdom with the Princess
+|0xF701-0|03D8|0984|Granseal's Minister has asked Bowie to kiss Princess Elis
+|0xF701-1|03D9|0985|unused flag
+|0xF701-2|03DA|0986|unused flag
+|0xF701-3|03DB|0987|unused flag
+|0xF701-4|03DC|0988|unused flag
+|0xF701-5|03DD|0989|unused flag
+|0xF701-6|03DE|0990|unused flag
+|0xF701-7|03DF|0991|unused flag
+|0xF702-0|03E0|0992|unused flag
+|0xF702-1|03E1|0993|unused flag
+|0xF702-2|03E2|0994|unused flag
+|0xF702-3|03E3|0995|unused flag
+|0xF702-4|03E4|0996|unused flag
+|0xF702-5|03E5|0997|unused flag
+|0xF702-6|03E6|0998|unused flag
+|0xF702-7|03E7|0999|The Nazca ship has been shot down and it has crash landed on Grans Island (also the Ancient Hall's door to the magic tunnel has been opened; also the cutscene has been unlocked, where Bowie is pulled by the Jewel of Light towards the Jewel Cave and the entrance to the Jewel Cave opens; also the map Ancient Tower underground room 2 has switched to map Zeon arena; also an entrance to the Galam/Zeoan battle map has been opened from the left side and the old access from the right side has been made impassable; also the portcullis in Galam has been opened)
+|0xF703-0..0xF705-7|3E8..3FF|1000..1023|unused flags
