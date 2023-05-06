@@ -696,3 +696,75 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF6EF-5|034D|0845|unused flag
 |0xF6EF-6|034E|0846|unused flag
 |0xF6EF-7|034F|0847|unused flag
+|0xF6F0-0|0350|0848|unused flag
+|0xF6F0-1|0351|0849|unused flag
+|0xF6F0-2|0352|0850|unused flag
+|0xF6F0-3|0353|0851|unused flag
+|0xF6F0-4|0354|0852|unused flag
+|0xF6F0-5|0355|0853|unused flag
+|0xF6F0-6|0356|0854|unused flag
+|0xF6F0-7|0357|0855|unused flag
+|0xF6F1-0|0358|0856|unused flag
+|0xF6F1-1|0359|0857|unused flag
+|0xF6F1-2|035A|0858|unused flag
+|0xF6F1-3|035B|0859|unused flag
+|0xF6F1-4|035C|0860|unused flag
+|0xF6F1-5|035D|0861|unused flag
+|0xF6F1-6|035E|0862|unused flag
+|0xF6F1-7|035F|0863|unused flag
+|0xF6F2-0|0360|0864|unused flag
+|0xF6F2-1|0361|0865|unused flag
+|0xF6F2-2|0362|0866|unused flag
+|0xF6F2-3|0363|0867|unused flag
+|0xF6F2-4|0364|0868|unused flag
+|0xF6F2-5|0365|0869|unused flag
+|0xF6F2-6|0366|0870|unused flag
+|0xF6F2-7|0367|0871|unused flag
+|0xF6F3-0|0368|0872|unused flag
+|0xF6F3-1|0369|0873|unused flag
+|0xF6F3-2|036A|0874|unused flag
+|0xF6F3-3|036B|0875|unused flag
+|0xF6F3-4|036C|0876|unused flag
+|0xF6F3-5|036D|0877|unused flag
+|0xF6F3-6|036E|0878|unused flag
+|0xF6F3-7|036F|0879|unused flag
+|0xF6F4-0|0370|0880|unused flag
+|0xF6F4-1|0371|0881|unused flag
+|0xF6F4-2|0372|0882|unused flag
+|0xF6F4-3|0373|0883|unused flag
+|0xF6F4-4|0374|0884|unused flag
+|0xF6F4-5|0375|0885|unused flag
+|0xF6F4-6|0376|0886|unused flag
+|0xF6F4-7|0377|0887|unused flag
+|0xF6F5-0|0378|0888|unused flag
+|0xF6F5-1|0379|0889|unused flag
+|0xF6F5-2|037A|0890|unused flag
+|0xF6F5-3|037B|0891|unused flag
+|0xF6F5-4|037C|0892|unused flag
+|0xF6F5-5|037D|0893|unused flag
+|0xF6F5-6|037E|0894|unused flag
+|0xF6F5-7|037F|0895|unused flag
+|0xF6F6-0|0380|0896|unused flag
+|0xF6F6-1|0381|0897|unused flag
+|0xF6F6-2|0382|0898|unused flag
+|0xF6F6-3|0383|0899|unused flag
+|0xF6F6-4|0384|0900|Bowie has used the Dry Stone to open the way to the Dwarven Village
+|0xF6F6-5|0385|0901|Bowie has been pulled by the Jewel of Light towards the Jewel Cave and the entrance to the Jewel Cave has been opened (The flag 999 must be set before in order to trigger this event!; also the stone in front of the chest with the Evil Axe has been moved and this chest has been activated)
+|0xF6F6-6|0386|0902|Bowie has pulled the Force Sword out of the tomb in the Jewel Cave
+|0xF6F6-7|0387|0903|Creed has offered himself as a priest at the bottom of the Ancient Tower (after Bowie has talked to him; this doesn't set the flag 904)
+|0xF6F7-0|0388|0904|Creed has offered himself as a priest at the bottom of the Ancient Tower (after Bowie has tried to pass Creed; this sets also the flag 903)
+|0xF6F7-1|0389|0905|unused flag
+|0xF6F7-2|038A|0906|unused flag
+|0xF6F7-3|038B|0907|unused flag
+|0xF6F7-4|038C|0908|unused flag
+|0xF6F7-5|038D|0909|unused flag
+|0xF6F7-6|038E|0910|The guy at the entrance of Roft has thought that Bowie is a Galam soldier and has tried to run away
+|0xF6F7-7|038F|0911|Petro's death scene has played in Roft while Paseran was sitting next to him
+|0xF6F8-0|0390|0912|unused flag
+|0xF6F8-1|0391|0913|unused flag
+|0xF6F8-2|0392|0914|unused flag
+|0xF6F8-3|0393|0915|unused flag
+|0xF6F8-4|0394|0916|unused flag
+|0xF6F8-5|0395|0917|unused flag
+|0xF6F8-6|0396|0918|unused flag
+|0xF6F8-7|0397|0919|unused flag
