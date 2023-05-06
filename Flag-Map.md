@@ -19,7 +19,7 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF6A6-0..0xF6A9-0 |100..118|0256..0280|Map setup temp flags (used to skip dialogue lines; cleared when entering a new map; 14 flags unused)
 |0xF6A9-1..0xF6B5-7 |119..17F|0281..0383|unused flags (= 103 potential temp flags for map setups)
 |0xF6B6-0..0xF6B6-1 |180..181|0384..0385|Jewel has been obtained
-|0xF6B6-2..0xF6B7-7 |182..18F|0386..0399|In battle cutscene has played (region activated; 10 unused flags)
+|0xF6B6-2..0xF6B7-7 |182..18F|0386..0399|In battle cutscene has played (region activated; 10 flags unused)
 |0xF6B8-0..0xF6BE-1 |190..1C1|0400..0449|Battle has been unlocked (cleared after completing the battle; 5 flags unused)
 |0xF6BE-2..0xF6C4-3 |1C2..1F3|0450..0499|Intro cutscene of battle has played (5 flags unused)
 |0xF6C4-4..0xF6CA-5 |1F4..225|0500..0549|Battle has been completed (= start of after battle cutscene; 5 flags unused)
@@ -459,8 +459,8 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF6D2-0|0260|0608|Bowie has agreed to go to the Ancient Tower with Astral
 |0xF6D2-1|0261|0609|Astral has exorcised the Gizmo out of King Granseal
 |0xF6D2-2|0262|0610|Bowie has agreed to go to see Hawel according to the royal order
-|0xF6D2-3|0263|0611|Bowie has awakened in Galam's jail (The flag 663 mustn't be set before!; also the Galam Drawbridge has been lowered)
-|0xF6D2-4|0264|0612|Cutscene at Hawel's house has played
+|0xF6D2-3|0263|0611|Bowie has awakened in a cell in Galam's jail (The flag 663 mustn't be set before!; also the Galam Drawbridge has been lowered)
+|0xF6D2-4|0264|0612|The historian Hawel has told Bowie that Granseal is lost because of the broken seal and then has died in his house from his injuries
 |0xF6D2-5|0265|0613|unused flag
 |0xF6D2-6|0266|0614|unused flag
 |0xF6D2-7|0267|0615|unused flag
@@ -508,7 +508,7 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF6D8-1|0291|0657|unused flag
 |0xF6D8-2|0292|0658|unused flag
 |0xF6D8-3|0293|0659|unused flag
-|0xF6D8-4|0294|0660|Bowie has woken up in a cell in Galam's jail
+|0xF6D8-4|0294|0660|Bowie has awakened in a cell in Galam's jail
 |0xF6D8-5|0295|0661|Slade has unlocked the cell doors in Galam's jail and Sarah has accused him of the momentous theft of the jewels
 |0xF6D8-6|0296|0662|Bowie has tried to go upstairs in Galam's jail and Slade opened the secret tunnel
 |0xF6D8-7|0297|0663|King Galam and Lemon have left Galam with their army to wage war against Granseal
