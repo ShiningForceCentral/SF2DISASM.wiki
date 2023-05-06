@@ -548,4 +548,103 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF6DD-1|02B0|0697|unused flag
 |0xF6DD-2|02B0|0698|unused flag
 |0xF6DD-3|02B0|0699|unused flag
-|.|.|.|.
+|0xF6DD-4|02BC|0700|The Granseal ship has crashed into Parmecia's shore (also Granseal's Minister has ordered to break up the ship and to build New Granseal from the lumber obtained)
+|0xF6DD-5|02BD|0701|The boys have tried to catch Peter in New Granseal and the Minister has rescued Peter to the Castle
+|0xF6DD-6|02BE|0702|Peter has got a welcome reception at New Granseal Castle and he has decided to follow Bowie to Volcanon (also this flag has unlocked the door to the item shop in New Granseal) 
+|0xF6DD-7|02BF|0703|Bowie has brought up the wooden plank onto the Granseal ship's deck (also the guy at the entrance of Ribble has initially thought Bowie was a spy and has run away)
+|0xF6DE-0|02C0|0704|unused flag
+|0xF6DE-1|02C1|0705|Bowie has automatically entered New Granseal after it was built
+|0xF6DE-2|02C2|0706|A sailor and a soldier have talked about a strange new animal (= Peter) in New Granseal
+|0xF6DE-3|02C3|0707|New Granseal has been built after one year of hard work
+|0xF6DE-4|02C4|0708|The mayor of Ribble has accused Bowie of coming to Ribble with warlike intent
+|0xF6DE-5|02C5|0709|The doors of Ribble's houses have been unlocked after talking to the mayor of Ribble
+|0xF6DE-6|02C6|0710|Oddler has wandered down from the Mount Volcano
+|0xF6DE-7|02C7|0711|Bowie has dislodged the tortoise in Polca and it has turned into a fairy (also set after Peter and Bowie have spoken with Volcanon in case the player previously missed the turtle)
+|0xF6DF-0|02C8|0712|Peter has asked after the battle 12 on Mount Volcano near Bedoe, why the monsters have been waiting for Bowie
+|0xF6DF-1|02C9|0713|The devils have been searching for injured Oddler on Mount Volcano near Bedoe before battle 12 has played
+|0xF6DF-2|02CA|0714|Battle 12 on Mount Volcano near Bedoe has been won
+|0xF6DF-3|02CB|0715|The bird guards of Bedoe have been killed in Polca after Bowie has returned from Bedoe
+|0xF6DF-4|02CC|0716|Bowie's raft-giving conversation with the mayor in Polca has taken place
+|0xF6DF-5|02CD|0717|The mayor of Polca has tried for the first time to have Bowie take Oddler with him (Peter declined)
+|0xF6DF-6|02CE|0718|Oddler has run after Bowie as he wanted to leave Polca and tagged along
+|0xF6DF-7|02CF|0719|The bird guards at the entrance of Bedoe initially didn't allow Bowie to enter Bedoe
+|0xF6E0-0|02D0|0720|The King of Bedoe has given orders to his soldiers and then they have dispersed
+|0xF6E0-1|02D1|0721|Bowie has spoken with King Bedoe
+|0xF6E0-2|02D2|0722|Peter and Bowie have spoken with Volcanon
+|0xF6E0-3|02D3|0723|A hatchling in Bedoe has shown Bowie how he can almost fly
+|0xF6E0-4|02D4|0724|Young Screech has fallen on Bowie in Bedoe and this is how Bowie saved his life
+|0xF6E0-5|02D5|0725|Bowie has agreed to Rohde in Hassan to go with him to get the Caravan
+|0xF6E0-6|02D6|0726|Bowie has talked to the priest in upstairs Hassan
+|0xF6E0-7|02D7|0727|Bowie has presented the Achilles Sword to Rohde in Hassan
+|0xF6E1-0|02D8|0728|The old man has told Bowie that his family has owned the Sky Orb for a long time and that his grandson Petro has taken it to Grans Island
+|0xF6E1-1|02D9|0729|The old man has decided to accompany Bowie to show him the Ancient Magic Tunnel and to search for the Sky Orb on Grans Island
+|0xF6E1-2|02DA|0730|The old man has opened the door to the Ancient Hall
+|0xF6E1-3|02DB|0731|Bowie has opened the tree in Ribble using the wooden panel
+|0xF6E1-4|02DC|0732|The old man has failed to open the Ancient Hall's door to the Ancient Tunnel, because Petro has locked it
+|0xF6E1-5|02DD|0733|unused flag
+|0xF6E1-6|02DE|0734|unused flag
+|0xF6E1-7|02DF|0735|unused flag
+|0xF6E2-0|02E0|0736|unused flag
+|0xF6E2-1|02E1|0737|unused flag
+|0xF6E2-2|02E2|0738|unused flag
+|0xF6E2-3|02E3|0739|unused flag
+|0xF6E2-4|02E4|0740|unused flag
+|0xF6E2-5|02E5|0741|unused flag
+|0xF6E2-6|02E6|0742|unused flag
+|0xF6E2-7|02E7|0743|unused flag
+|0xF6E3-0|02E8|0744|unused flag
+|0xF6E3-1|02E9|0745|unused flag
+|0xF6E3-2|02EA|0746|unused flag
+|0xF6E3-3|02EB|0747|unused flag
+|0xF6E3-4|02EC|0748|unused flag
+|0xF6E3-5|02ED|0749|unused flag
+|0xF6E3-6|02EE|0750|Rohde has shot away the blockage at the North Cave using the cannon and the dynamite
+|0xF6E3-7|02EF|0751|Elric has opened the passage to Devil's Tail
+|0xF6E4-0|02F0|0752|unused flag
+|0xF6E4-1|02F1|0753|unused flag
+|0xF6E4-2|02F2|0754|unused flag
+|0xF6E4-3|02F3|0755|unused flag
+|0xF6E4-4|02F4|0756|unused flag
+|0xF6E4-5|02F5|0757|unused flag
+|0xF6E4-6|02F6|0758|unused flag
+|0xF6E4-7|02F7|0759|Bowie has talked to one of the dwarves in the Dwarven Mine near the Elven Town (first time visiting after Taros)
+|0xF6E5-0|02F8|0760|The fairy has cured the sick dwarf in the Dwarven Mine (after the events in Creed's mansion)
+|0xF6E5-1|02F9|0761|A dwarf has given Bowie the cannon in the Dwarven Mine
+|0xF6E5-2|02FA|0762|The fairy has followed Bowie from Creed's Mansion to the Dwarven Mine
+|0xF6E5-3|02FB|0763|unused flag
+|0xF6E5-4|02FC|0764|unused flag
+|0xF6E5-5|02FD|0765|unused flag
+|0xF6E5-6|02FE|0766|unused flag
+|0xF6E5-7|02FF|0767|unused flag
+|0xF6E6-0|0300|0768|unused flag
+|0xF6E6-1|0301|0769|unused flag
+|0xF6E6-2|0302|0770|unused flag
+|0xF6E6-3|0303|0771|unused flag
+|0xF6E6-4|0304|0772|unused flag
+|0xF6E6-5|0305|0773|unused flag
+|0xF6E6-6|0306|0774|Servant Goliath hasn't allowed Bowie to go into the main room of Creed's Mansion for visiting Mr Creed
+|0xF6E6-7|0307|0775|unused flag
+|0xF6E7-0|0308|0776|Goliath has placed Bowie's force on the Desktop after Bowie's force has touched the magic door and has shrunk
+|0xF6E7-1|0309|0777|King Ponpei has ordered Bowie to fight against his chess army
+|0xF6E7-2|030A|0778|King Ponpei has delivered the cotton ballon in a chest to Bowie after winning the chess battle
+|0xF6E7-3|030B|0779|The Cotton Balloon has popped and Bowie's force has landed in the Floor World
+|0xF6E7-4|030C|0780|A man in Floor World has tried to lift the giant ring (= Running Ring)
+|0xF6E7-5|030D|0781|Bowie has been surprised by Willard in a side passage of the Floor World
+|0xF6E7-6|030E|0782|unused flag
+|0xF6E7-7|030F|0783|Creed has restored Bowie's Force to their original size and has went down to the basement
+|0xF6E8-0|0310|0784|The Evil Spirit cutscene has played in the basement of Creed's Mansion
+|0xF6E8-1|0311|0785|The fairy has followed Bowie from Creed's Mansion to the Dwarven Mine
+|0xF6E8-2|0312|0786|Oddler has elected to stay behind at Creed's Mansion
+|0xF6E8-3|0313|0787|One of the four Creed's Mansion's force members has joined the force
+|0xF6E8-4|0314|0788|unused flag
+|0xF6E8-5|0315|0789|unused flag
+|0xF6E8-6|0316|0790|unused flag
+|0xF6E8-7|0317|0791|unused flag
+|0xF6E9-0|0318|0792|unused flag
+|0xF6E9-1|0319|0793|unused flag
+|0xF6E9-2|031A|0794|unused flag
+|0xF6E9-3|031B|0795|unused flag
+|0xF6E9-4|031C|0796|unused flag
+|0xF6E9-5|031D|0797|unused flag
+|0xF6E9-6|031E|0798|Bowie has talked to Rohde in Hassan not having the Achilles Sword                     
+|0xF6E9-7|031F|0799|Bowie has agreed at King Bedoe to kill Zeon
