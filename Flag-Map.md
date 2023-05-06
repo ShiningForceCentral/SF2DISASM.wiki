@@ -268,7 +268,20 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF6A6-5|0105|0261|Sir Astral has asked Bowie in school basement for his opinion on the last night's storm (= temp flag 05); also an old adviser of King Granseal has asked what was wrong with the King because he is usually down at that time; also a guard of Granseal Castle has admitted he didn't think the possessed king of Granseal could be so strong; also Oddler has asked Bowie in Polca not to kill him
 |0xF6A6-6|0106|0262|A busy servant of Granseal Castle has complained about the lazy soldiers (= temp flag 06); also a guard of Granseal Castle has forbidden Princess Elis to go up to her posessed father; also the mayor of Polca has asked Bowie a second time to take Oddler with him
 |0xF6A6-7|0107|0263|A messenger from Galam has spoken in Granseal Castle (= temp flag 07)
-|0xF6A7-0..0xF6A8-5|0108..0115|0264..0277|unused flags (= temp flags 08..15)
+|0xF6A7-0|0108|0264|unused flag (= temp flag 08)
+|0xF6A7-1|0109|0265|unused flag (= temp flag 09)
+|0xF6A7-2|010A|0266|unused flag (= temp flag 0A)
+|0xF6A7-3|010B|0267|unused flag (= temp flag 0B)
+|0xF6A7-4|010C|0268|unused flag (= temp flag 0C)
+|0xF6A7-5|010D|0269|unused flag (= temp flag 0D)
+|0xF6A7-6|010E|0270|unused flag (= temp flag 0E)
+|0xF6A7-7|010F|0271|unused flag (= temp flag 0F)
+|0xF6A8-0|0110|0272|unused flag (= temp flag 10)
+|0xF6A8-1|0111|0273|unused flag (= temp flag 11)
+|0xF6A8-2|0112|0274|unused flag (= temp flag 12)
+|0xF6A8-3|0113|0275|unused flag (= temp flag 13)
+|0xF6A8-4|0114|0276|unused flag (= temp flag 14)
+|0xF6A8-5|0115|0277|unused flag (= temp flag 15)
 |0xF6A8-6|0116|0278|A kid in Granseal has told Bowie that his mother doesn't let him go to the newly opened pet shop (= temp flag 16)
 |0xF6A8-7|0117|0279|A villager in Granseal has complained that mainland strangers have opened a pet shop in Granseal (= temp flag 17)
 |0xF6A9-0|0118|0280|A villager in Granseal has asked Bowie if he has seen or smelt any sulfur (= temp flag 18)
@@ -848,4 +861,5 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF702-5|03E5|0997|unused flag
 |0xF702-6|03E6|0998|unused flag
 |0xF702-7|03E7|0999|The Nazca ship has been shot down and it has crash landed on Grans Island (also the Ancient Hall's door to the magic tunnel has been opened; also the cutscene has been unlocked, where Bowie is pulled by the Jewel of Light towards the Jewel Cave and the entrance to the Jewel Cave opens; also the map Ancient Tower underground room 2 has switched to map Zeon arena; also an entrance to the final battle map has been opened from the left side and the old access from the right side has been made impassable; also the portcullis in Galam has been opened)
+|.|.|.|.
 |0xF703-0..0xF705-7|3E8..3FF|1000..1023|unused flags
