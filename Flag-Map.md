@@ -260,11 +260,11 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |.|.|.|.
 |0xF6A1-6..0xF6A5-7|0DE..0FF|0222..0255|unused flags (= 34 potential flags for chests, barrels or vases)
 |.|.|.|.
-|0xF6A6-0|0100|0256|A woman in Granseal Castle has asked Bowie if he has heard a strange noise (= temp flag 00); also two soldiers didn't let you leave Granseal Castle before Astral hasn't exorcized King Granseal; also a Granseal's soldier has admitted that he hates fighting and that he has almost forgotten how to fight; also the Minister of Granseal has questioned legends about the Ancient Tower; also a Galam Castle's servant has heard that Lemon and King Galam are arguing; also Rohde standing in front of the blocked cave has sent Bowie (the fool) to bring the forgotten dynamite; also a guard in the path from Granseal's Castle to Ancient Tower has said that this path leads to the Ancient Tower; also the guard in the path to Ancient Tower has moved to the side and the 1st battle has been unlocked; also Sir Astral had to stay in New Granseal's Castle, so that he thought he never would see Volcanon; also the Mayor of Ribble has told Bowie about Parmecia's ancestors who came from Rune in the south east; also the historian Paseran from Ribble has spoken at the entrance of the Ancient Hall; also Rick has joined the force at the entrance of Hassan; also a villager in Polca has doubted Bowie came through the cave; also the old man has mistaken Bowie for his grandson Petro; also a woman in Desktop Kingdom has said that the Cotton Balloon is a very special treasure; also the path from Parmecia to Grans Island has appeared; also Ketto's priest has said that he can't open his church; also Peter has asked Sir Astral after landing if he is alright; also a villager from Roft has regretted not having flown on the Nazca Ship and has learned that this plane crashed
+|0xF6A6-0|0100|0256|A woman in Granseal Castle has asked Bowie if he has heard a strange noise (= temp flag 00); also two soldiers didn't let Bowie leave Granseal Castle before Sir Astral hasn't exorcized King Granseal; also a Granseal's soldier has admitted that he hates fighting and that he has almost forgotten how to fight; also the Minister of Granseal has questioned legends about the Ancient Tower; also a Galam Castle's servant has heard that Lemon and King Galam are arguing; also Rohde standing in front of the blocked cave has sent Bowie (the fool) to bring the forgotten dynamite; also a guard in the path from Granseal's Castle to Ancient Tower has said that this path leads to the Ancient Tower; also the guard in the path to Ancient Tower has moved to the side and the 1st battle has been unlocked; also Sir Astral had to stay in New Granseal's Castle, so that he thought he never would see Volcanon; also the Mayor of Ribble has told Bowie about Parmecia's ancestors who came from Rune in the south east; also the historian Paseran from Ribble has spoken at the entrance of the Ancient Hall; also Rick has joined the force at the entrance of Hassan; also a villager in Polca has doubted Bowie came through the cave; also the old man has mistaken Bowie for his grandson Petro; also a woman in Desktop Kingdom has said that the Cotton Balloon is a very special treasure; also the path from Parmecia to Grans Island has appeared; also Ketto's priest has said that he can't open his church; also Peter has asked Sir Astral after landing if he is alright; also a villager from Roft has regretted not having flown on the Nazca Ship and has learned that this plane crashed
 |0xF6A6-1|0101|0257|The guard of Granseal's entrance has insulted Bowie an unruly boy (= temp flag 01); also a Granseal's soldier has said that Galam and Granseal are allies and has asked if guarding the country is necessary; also a soldier in Granseal Castle has told that Sir Astral is sleeping in the King's Bedroom; also a servant in the dress room of the Granseal Castle has screamed while Bowie entered; also the Princess Elis has thanked Bowie for saving King Granseal's life and she has promised to take care of Sir Astral; also the ship crashed into Parmecia's shore and Bowie has brought up a plank onto deck; also a villager of Polca has exclaimed that Mount Volcano has erupted; also the old man has invited Bowie to come into his shrine in east Parmecia; also Ketto's weapon merchant has stated that he can no longer sell weapons because of the devils; also a Paladin in Pacalon Castle has doubted the need of combat practice; also Sir Astral has told everyone to leave the crashed ancient plane; also a villager in Roft has called the devils cruel for killing Petro and has asked Bowie to defeat the devils
 |0xF6A6-2|0102|0258|A guard of Granseal Castle has forbidden Bowie to enter the Castle (= temp flag 02); also a Granseal Castle's guard has said that weapons are stored next to him; also Sir Astral has asked Bowie in Granseal Castle if he is going to see Mr. Hawel and has said _I trust you, son._; also the guy at the entrance of Ribble has called Bowie a spy and has run away; also the old man has decided to leave his shrine and to accompany Bowie to the magic tunnel; also the guard of Desktop Kingdom has warned Bowie about the dangerous Floor World; also the initial scene on entering Roft has played
 |0xF6A6-3|0103|0259|Another guard of Granseal Castle has forbidden Bowie to enter the Castle (= temp flag 03); also a Granseal Castle's guard has shown King Granseal's public room and has remarked that Bowie was too young to work for the king; also the Minister of Granseal has told having seen how a devil has entered King Granseal's body
-|0xF6A6-4|0104|0260|Sarah has taken her place in Granseal's school (= temp flag 04); also a Granseal Castle's guard has admitted seeing Astral walking into King's bedroom; also a Granseal Castle's guard in King's bedroom has asked Bowie to stop the possessed king; also a guard has said in Granseal Castle that princess Elis hasn't rested since the King collapsed; also the mayor of Polca has begged Bowie to take Oddler with him; also Zynk has walked and thought in Roft after Petro's death
+|0xF6A6-4|0104|0260|Sarah has taken her place in Granseal's school (= temp flag 04); also a Granseal Castle's guard has admitted seeing Sir Astral walking into King's bedroom; also a Granseal Castle's guard in King's bedroom has asked Bowie to stop the possessed king; also a guard has said in Granseal Castle that princess Elis hasn't rested since the King collapsed; also the mayor of Polca has begged Bowie to take Oddler with him; also Zynk has walked and thought in Roft after Petro's death
 |0xF6A6-5|0105|0261|Sir Astral has asked Bowie in school basement for his opinion on the last night's storm (= temp flag 05); also an old adviser of King Granseal has asked what was wrong with the King because he is usually down at that time; also a guard of Granseal Castle has admitted he didn't think the possessed king of Granseal could be so strong; also Oddler has asked Bowie in Polca not to kill him
 |0xF6A6-6|0106|0262|A busy servant of Granseal Castle has complained about the lazy soldiers (= temp flag 06); also a guard of Granseal Castle has forbidden Princess Elis to go up to her posessed father; also the mayor of Polca has asked Bowie a second time to take Oddler with him
 |0xF6A6-7|0107|0263|A messenger from Galam has spoken in Granseal Castle (= temp flag 07)
@@ -463,14 +463,14 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |.|.|.|.
 |0xF6D1-0|0258|0600|Bowie has agreed to go into Granseal Castle
 |0xF6D1-1|0259|0601|Bowie has been intercepted by his mother going downstairs
-|0xF6D1-2|025A|0602|Bowie has talked to Astral a second time in school basement
+|0xF6D1-2|025A|0602|Bowie has talked to Sir Astral a second time in school basement
 |0xF6D1-3|025B|0603|Messenger scene has played in school and Bowie disagreed to go into Granseal Castle
 |0xF6D1-4|025C|0604|The guards have allowed Bowie into Granseal Castle
-|0xF6D1-5|025D|0605|Cutscene in King's bedroom has played and Astral has left the room
+|0xF6D1-5|025D|0605|Cutscene in King's bedroom has played and Sir Astral has left the room
 |0xF6D1-6|025E|0606|unused flag
-|0xF6D1-7|025F|0607|Bowie has talked to Astral about going to the Ancient Tower and disagreed
-|0xF6D2-0|0260|0608|Bowie has agreed to go to the Ancient Tower with Astral
-|0xF6D2-1|0261|0609|Astral has exorcised the Gizmo out of King Granseal
+|0xF6D1-7|025F|0607|Bowie has talked to Sir Astral about going to the Ancient Tower and disagreed
+|0xF6D2-0|0260|0608|Bowie has agreed to go to the Ancient Tower with Sir Astral
+|0xF6D2-1|0261|0609|Sir Astral has exorcised the Gizmo out of King Granseal
 |0xF6D2-2|0262|0610|Bowie has agreed to go to see Hawel according to the royal order
 |0xF6D2-3|0263|0611|Bowie has awakened in a cell in Galam's jail (The flag 663 mustn't be set before!; also the Galam Drawbridge has been lowered)
 |0xF6D2-4|0264|0612|The historian Hawel has told Bowie that Granseal is lost because of the broken seal and then has died in his house from his injuries
@@ -481,10 +481,10 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF6D3-1|0269|0617|unused flag
 |0xF6D3-2|026A|0618|unused flag
 |0xF6D3-3|026B|0619|unused flag
-|0xF6D3-4|026C|0620|Astral has talked Lemon into heading to the Ancient Tower, because King Galam lied about the war
+|0xF6D3-4|026C|0620|Sir Astral has talked Lemon into heading to the Ancient Tower, because King Galam lied about the war
 |0xF6D3-5|026D|0621|King Granseal and his Minister have decided to accompany Bowie to the tower
-|0xF6D3-6|026E|0622|Astral has ordered Bowie to escape from Granseal Castle
-|0xF6D3-7|026F|0623|Astral has noticed that everyone left Granseal Castle safely
+|0xF6D3-6|026E|0622|Sir Astral has ordered Bowie to escape from Granseal Castle
+|0xF6D3-7|026F|0623|Sir Astral has noticed that everyone left Granseal Castle safely
 |0xF6D4-0|0270|0624|Waiting soldiers have been fallen into a huge chasm in front of Granseal Castle
 |0xF6D4-1|0271|0625|unused flag
 |0xF6D4-2|0272|0626|unused flag
@@ -666,7 +666,7 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF6EA-2|0322|0802|The Evil Spirit cutscene has played in the basement of Creed's Mansion (also some buildings in New Granseal have been finished)
 |0xF6EA-3|0323|0803|Bowie's force has returned to New Granseal from Creed's Mansion and was greeted by a soldier near the Castle
 |0xF6EA-4|0324|0804|The dwarf near the Weapon Shop in New Granseal has given Bowie Dynamite after returning from Creed and Dwarven Mine
-|0xF6EA-5|0325|0805|Astral has joined the force as an adviser after returning to New Granseal from Creed's Mansion
+|0xF6EA-5|0325|0805|Sir Astral has joined the force as an adviser after returning to New Granseal from Creed's Mansion
 |0xF6EA-6|0326|0806|Janet has joined the force at the entrance of New Granseal after returning from Creed's Mansion
 |0xF6EA-7|0327|0807|unused flag
 |0xF6EB-0|0328|0808|unused flag
