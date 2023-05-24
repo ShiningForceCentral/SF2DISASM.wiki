@@ -198,5 +198,5 @@
 |0xFFF719              |holds which church we last saved at (for teleporting back after we EGRESS or lose)
 |0xFFF71A              |current turn order 2 byte pairs (index, altered agility score)
 |0xFFF79A              |current turn index * 2 (or current byte of F71A)
-|0xFFF7A8-0xFFF7AE       |current mithril weapon index (may be after too, for multiple) as a word
+|0xFFF7A8-0xFFF7AE       |currently ordered mithril weapons (4 indexes, each 2 bytes)
 |0xFFFF38              |holds which script line index we're currently using
