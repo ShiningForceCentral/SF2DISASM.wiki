@@ -178,7 +178,7 @@
 |0xFFDF20              |game playtime
 |0xFFDF4A              |current portrait palette ???
 |0xFFDFB0              |"random" value for determining AI/hit chance??
-|0xFFE800              |start of character data (32 slots, 56 bytes each)
+|0xFFE800              |start of character data (32 character slots, 56 bytes each)
 |0xFFEF00              |start of monster data loaded from current battle (20 monster slots, 56 bytes each)
 |0xFFF600              |current force gold (4 bytes)
 |0xFFF604              |items in deals (128 slots, 4 bits each, item index is location, number of that item index is entry (up to 15 (=F))
