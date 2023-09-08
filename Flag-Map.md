@@ -1,8 +1,8 @@
 ### Flag Map
 
 All flags are stored from the address 0xF686 (=0xFFF686) to 0xF705 (=0xFFF705) in RAM. Each byte in memory is considered 8 bits.
-Each flag requires 1 bit of memory. All flags are therefore stored from most significant (=first) bit to less significant (=eighth) bit in each byte. The index of any flag is at the same time the bit address of this flag counted up from the first bit at the byte address 0xFFF686. A flag is set, if the corresponding bit value is 1.
-Example: As soon as you choose the difficulty HARD at the game start, the flag "difficulty 1" with the number 78 (in decimal) is set. 78 divided by 8 gives 9 remainder 6. To get the RAM address of this flag add 9 bytes (in hex) to 0xFFF686 (receive 0xFFF68F) and then add 6 bits (in hex) (receive 0xFFF68F-6). If the byte at 0xFFF68F was 00000000 before, setting the flag will change this byte to 00000010. As the binary number 00000010 is 02 in hex, setting the difficulty 1 flag means to add the hex byte value 02 to the previous hex byte value stored at the RAM address 0xFFF68F.
+Each flag requires 1 bit of memory. All flags are therefore stored from least significant (=zeroth) bit to most significant (=seventh) bit in each byte. The index of any flag is at the same time the bit address of this flag counted up from the zeroth bit at the byte address 0xFFF686. A flag is set, if the corresponding bit value is 1.
+Example: As soon as you choose the difficulty HARD at the game start, the flag "difficulty 1" with the index number 78 (in decimal) is set. 78 divided by 8 gives 9 remainder 6. To get the RAM address of this flag add 9 bytes (in hex) to 0xFFF686 (receive 0xFFF68F) and then add 6 bits (in hex) (receive 0xFFF68F-6). If the byte at 0xFFF68F was 00000000 before, setting the flag will change this byte to 01000000. As the binary number 01000000 is 40 in hex, setting the difficulty 1 flag means to add the hex byte value 40 to the previous hex byte value stored at the RAM address 0xFFF68F.
 
 |Address in RAM        |Flag index in hex|Flag index in decimal|Description|
 |:---------------------|:--------|:------------|:----------|
