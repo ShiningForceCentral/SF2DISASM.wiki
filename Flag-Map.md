@@ -649,7 +649,7 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF6E8-0|0310|0784|The Evil Spirit cutscene has played in the basement of Creed's Mansion
 |0xF6E8-1|0311|0785|The fairy has followed Bowie from Creed's Mansion to the Dwarven Mine
 |0xF6E8-2|0312|0786|Oddler has elected to stay behind at Creed's Mansion
-|0xF6E8-3|0313|0787|One of the four Creed's Mansion's force members has joined the force
+|0xF6E8-3|0313|0787|One of the four characters at Creed's Mansion has joined the force
 |0xF6E8-4|0314|0788|unused flag
 |0xF6E8-5|0315|0789|unused flag
 |0xF6E8-6|0316|0790|unused flag
