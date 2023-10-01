@@ -161,11 +161,11 @@
 |0xFFDD00-0xFFDDFF       |sprite table... for force members? 32 entries of 8 bytes
 |0xFFDE00-0xFFDE7F       |sprite table? 16 entries of 8 bytes
 |0xFFDE80              |loaded number
-|0xFFDE97              |player 1 state A of buttons (80=start, 40=A, 20=C, 10=B, 8=right, 4=left, 2=down, 1=up)
-|0xFFDE98              |player 1 state B of buttons (80=start, 40=A, 20=C, 10=B, 8=mode, 4=X, 2=Y, 1=Z)
-|0xFFDE99              |player 2 state A of buttons (80=start, 40=A, 20=C, 10=B, 8=right, 4=left, 2=down, 1=up)
-|0xFFDE9A              |player 2 state B of buttons (80=start, 40=A, 20=C, 10=B, 8=mode, 4=X, 2=Y, 1=Z)
-|0xFFDE9B              |current player (= player 1 state A of buttons) 
+|0xFFDE97              |player 1 button group A (80=Start, 40=A, 20=C, 10=B, 8=Right, 4=Left, 2=Down, 1=Up)
+|0xFFDE98              |player 1 button group B (80=Start, 40=A, 20=C, 10=B, 8=Mode, 4=X, 2=Y, 1=Z)
+|0xFFDE99              |player 2 button group A (80=Start, 40=A, 20=C, 10=B, 8=Right, 4=Left, 2=Down, 1=Up)
+|0xFFDE9A              |player 2 button group B (80=Start, 40=A, 20=C, 10=B, 8=Mode, 4=X, 2=Y, 1=Z)
+|0xFFDE9B              |current player (= player 1 button group A by default) 
 |0xFFDE9C              |first direction moved (same as above) if still moving (or holding move buttons)
 |0xFFDEA4              |value for "randomizing"
 |0xFFDEE0              |number of songs in stack
