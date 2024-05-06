@@ -171,7 +171,7 @@
 |0xFFDEE0              |number of songs in stack
 |0xFFDEE1              |current song playing
 |0xFFDEE2              |previous songs
-|0xFFDEF0-0xFFDEF5       |related to various screen effects (fade, flash, tint) and their speed
+|0xFFDEF0-0xFFDEF5     |related to various screen effects (fade, flash, tint) and their speed
 |0xFFDEF7|
 |0xFFDEF8              |what kind of action we're currently doing
 |0xFFDEF9              |ticks of current second; increments RAM:df20 when hits 0x40
@@ -179,12 +179,12 @@
 |0xFFDF20              |game playtime
 |0xFFDF4A              |current portrait palette ???
 |0xFFDFB0              |"random" value for determining AI/hit chance??
-|0xFFE800              |start of character data (32 character slots, 56 bytes each)
-|0xFFEF00              |start of monster data loaded from current battle (32 monster slots, 56 bytes each)
+|0xFFE800-0xFFEEFF     |character data (32 character slots, 56 bytes each)
+|0xFFEF00-0xFFF5FF     |monster data loaded from current battle (32 monster slots, 56 bytes each)
 |0xFFF600              |current force gold (4 bytes)
-|0xFFF604              |items in deals (128 slots, 4 bits each, item index is location, number of that item index is entry (up to 15 (=F))
+|0xFFF604-0xFFF643     |items in deals (128 slots, 4 bits each, item index is location, number of that item index is entry (up to 15 (=F))
 |0xFFF644              |number of items in caravan
-|0xFFF646              |item indexes in caravan (64 slots, 1 byte each, 7F=no item)
+|0xFFF646-0xFFF685     |item indexes in caravan (64 slots, 1 byte each, 7F=no item)
 |0xFFF686-0xFFF705     |game flags (1024 slots, 1 bit each, set=1, not set=0)
 |0xFFF706              |camera lock x1
 |0xFFF707              |camera lock y1
@@ -200,5 +200,5 @@
 |0xFFF71A              |current turn order 2 byte pairs (index, altered agility score)
 |0xFFF79A              |current turn index * 2 (or current byte of F71A)
 |0xFFF7A4-0xFFF7A7     |enemy item dropped flags (32 slots, 1 bit each, set=1, not set=0)
-|0xFFF7A8-0xFFF7AF       |currently ordered mithril weapons at the blacksmith (4 slots, 2 bytes each)
+|0xFFF7A8-0xFFF7AF     |currently ordered mithril weapons at the blacksmith (4 slots, 2 bytes each)
 |0xFFFF38              |holds which script line index we're currently using
