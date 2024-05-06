@@ -185,7 +185,7 @@
 |0xFFF604              |items in deals (128 slots, 4 bits each, item index is location, number of that item index is entry (up to 15 (=F))
 |0xFFF644              |number of items in caravan
 |0xFFF646              |item indexes in caravan (64 slots, 1 byte each, 7F=no item)
-|0xFFF686-0xFFF705     |flags (1024 slots, 1 bit each, set=1, not set=0)
+|0xFFF686-0xFFF705     |game flags (1024 slots, 1 bit each, set=1, not set=0)
 |0xFFF706              |camera lock x1
 |0xFFF707              |camera lock y1
 |0xFFF708              |camera lock x2
@@ -199,5 +199,6 @@
 |0xFFF719              |holds which church we last saved at (for teleporting back after we EGRESS or lose)
 |0xFFF71A              |current turn order 2 byte pairs (index, altered agility score)
 |0xFFF79A              |current turn index * 2 (or current byte of F71A)
+|0xFFF7A4-0xFFF7A7     |enemy item dropped flags (32 slots, 1 bit each, set=1, not set=0)
 |0xFFF7A8-0xFFF7AF       |currently ordered mithril weapons at the blacksmith (4 slots, 2 bytes each)
 |0xFFFF38              |holds which script line index we're currently using
