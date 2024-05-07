@@ -155,11 +155,11 @@
 |0xFFD020              |palette 2 (2 bytes each color, ?BGR)
 |0xFFD040              |palette 3 (2 bytes each color, ?BGR)
 |0xFFD060              |palette 4 (2 bytes each color, ?BGR)
-|0xFFD080-0xFFD09F       |palette for battle sprites, palette for current map
-|0xFFD0C0-0xFFD0DF       |palette for U/I sprites
-|0xFFDC80-0xFFDCFF       |start of entity info / sprite table? 16 entries of 8 bytes
-|0xFFDD00-0xFFDDFF       |sprite table... for force members? 32 entries of 8 bytes
-|0xFFDE00-0xFFDE7F       |sprite table? 16 entries of 8 bytes
+|0xFFD080-0xFFD09F     |palette for battle sprites, palette for current map
+|0xFFD0C0-0xFFD0DF     |palette for U/I sprites
+|0xFFDC80-0xFFDCFF     |start of entity info / sprite table? 16 entries of 8 bytes
+|0xFFDD00-0xFFDDFF     |sprite table... for force members? 32 entries of 8 bytes
+|0xFFDE00-0xFFDE7F     |sprite table? 16 entries of 8 bytes
 |0xFFDE80              |loaded number
 |0xFFDE97              |player 1 button group A (80=Start, 40=A, 20=C, 10=B, 8=Right, 4=Left, 2=Down, 1=Up)
 |0xFFDE98              |player 1 button group B (80=Start, 40=A, 20=C, 10=B, 8=Mode, 4=X, 2=Y, 1=Z)
@@ -172,11 +172,12 @@
 |0xFFDEE1              |current song playing
 |0xFFDEE2              |previous songs
 |0xFFDEF0-0xFFDEF5     |related to various screen effects (fade, flash, tint) and their speed
-|0xFFDEF7|
+|0xFFDEF7              |
 |0xFFDEF8              |what kind of action we're currently doing
 |0xFFDEF9              |ticks of current second; increments RAM:df20 when hits 0x40
 |0xFFDEFA              |pointers to common functions  ???
-|0xFFDF20              |game playtime
+|0xFFDF1E              |seconds counter
+|0xFFDF22              |special battle time
 |0xFFDF4A              |current portrait palette ???
 |0xFFDFB0              |"random" value for determining AI/hit chance??
 |0xFFE800-0xFFEEFF     |character data (32 character slots, 56 bytes each)
@@ -190,15 +191,19 @@
 |0xFFF707              |camera lock y1
 |0xFFF708              |camera lock x2
 |0xFFF709              |camera lock y2
-|0xFFF710              |holds which player entity we are (00=BOWIE, 01=caravan, 02=raft)
-|0xFFF711              |holds which map index we're currently using
-|0xFFF712              |holds which battle we're currently doing
+|0xFFF710              |current player type (00=Bowie, 01=caravan, 02=raft)
+|0xFFF711              |current map
+|0xFFF712              |current battle
 |0xFFF713              |raft x coord
 |0xFFF714              |raft y coord
 |0xFFF715              |raft facing
+|0xFFF717              |battle message speed (00=slow, 01=medium slow, 02=medium fast, 03=fast)
+|0xFFF718              |battle messages toggle (00=on, 01=off)
 |0xFFF719              |holds which church we last saved at (for teleporting back after we EGRESS or lose)
 |0xFFF71A              |current turn order 2 byte pairs (index, altered agility score)
 |0xFFF79A              |current turn index * 2 (or current byte of F71A)
+|0xFFF79C              |saved seconds counter
+|0xFFF7A0              |special battle record
 |0xFFF7A4-0xFFF7A7     |enemy item dropped flags (32 slots, 1 bit each, set=1, not set=0)
 |0xFFF7A8-0xFFF7AF     |currently ordered mithril weapons at the blacksmith (4 slots, 2 bytes each)
 |0xFFFF38              |holds which script line index we're currently using
