@@ -174,10 +174,10 @@
 |0xFFDEF0-0xFFDEF5     |related to various screen effects (fade, flash, tint) and their speed
 |0xFFDEF7              |
 |0xFFDEF8              |what kind of action we're currently doing
-|0xFFDEF9              |ticks of current second; increments RAM:df20 when hits 0x40
+|0xFFDEF9              |frames of current second in battle; increments 0xFFDF1E when hits 60
 |0xFFDEFA              |pointers to common functions  ???
-|0xFFDF1E              |seconds counter
-|0xFFDF22              |special battle time
+|0xFFDF1E-0xFFDF21     |current battle time (in seconds; 1 sec = 60 frames)
+|0xFFDF22-0xFFDF25     |special battle time (in seconds)
 |0xFFDF4A              |current portrait palette ???
 |0xFFDFB0              |"random" value for determining AI/hit chance??
 |0xFFE800-0xFFEEFF     |character data (32 character slots, 56 bytes each)
@@ -202,7 +202,7 @@
 |0xFFF719              |holds which church we last saved at (for teleporting back after we EGRESS or lose)
 |0xFFF71A              |current turn order 2 byte pairs (index, altered agility score)
 |0xFFF79A              |current turn index * 2 (or current byte of F71A)
-|0xFFF79C              |saved seconds counter
+|0xFFF79C              |saved battle time (mid battle; in seconds)
 |0xFFF7A0              |special battle record (359999 seconds = 99 hours 59 min 59 sec at the game start)
 |0xFFF7A4-0xFFF7A7     |enemy item dropped flags (32 slots, 1 bit each, set=1, not set=0)
 |0xFFF7A8-0xFFF7AF     |currently ordered mithril weapons at the blacksmith (4 slots, 2 bytes each)
