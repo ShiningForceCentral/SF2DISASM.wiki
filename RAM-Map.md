@@ -203,7 +203,7 @@
 |0xFFF71A              |current turn order 2 byte pairs (index, altered agility score)
 |0xFFF79A              |current turn index * 2 (or current byte of F71A)
 |0xFFF79C              |saved seconds counter
-|0xFFF7A0              |special battle record
+|0xFFF7A0              |special battle record (359999 seconds = 99 hours 59 min 59 sec at the game start)
 |0xFFF7A4-0xFFF7A7     |enemy item dropped flags (32 slots, 1 bit each, set=1, not set=0)
 |0xFFF7A8-0xFFF7AF     |currently ordered mithril weapons at the blacksmith (4 slots, 2 bytes each)
 |0xFFFF38              |holds which script line index we're currently using
