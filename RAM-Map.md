@@ -17,9 +17,9 @@
 |0xFF9304              |item icons (plus jewels of light / evil) in status screen
 |0xFF9803              |whether or not current enemy is currently moving (00 or FF)
 |0xFF9804              |move order for enemy (00-03, one tile per byte, until FF is found)
-|0xFF9B04-0xFFA303       |animating tiles used on current map
-|0xFFA304-0xFFA703       |some other kind of map tiles... possibly also animated?
-|0xFFA804-0xFFA80B       |camera pos, and layer pos/parallax?
+|0xFF9B04-0xFFA303     |animating tiles used on current map
+|0xFFA304-0xFFA703     |some other kind of map tiles... possibly also animated?
+|0xFFA804-0xFFA80B     |camera pos, and layer pos/parallax?
 |0xFFA80C              |word related to screen shake effect
 |0xFFA810              |camera X relative to 0 ???
 |0xFFA812              |camera Y relative to 0 ???
@@ -31,7 +31,7 @@
 |0xFFA81E              |camera Y dest relative to map bounds ???
 |0xFFA82C              |seems to hold who the current player entity is, or if player has control at all, or something like this
 |0xFFA82D              |goes to 1 very quickly when entering a house (layer disappearing?)... used in csc34_setBlocks
-|0xFFA82E-0xFFA849       |map properties, loaded on map load
+|0xFFA82E-0xFFA849     |map properties, loaded on map load
 |0xFFA84A              |current event type and args
 |0xFFA84C              |related to how map transitions (eg scroll left/right/up/down)
 |0xFFA84D              |new map ID when warping to new map
@@ -78,7 +78,7 @@
 |0xFFB0AB              |auto battle; $00 (not set) or $FF (set)
 |0xFFB0AC              |cheat mode config code; $00 (not entered) or $FF (entered)
 |0xFFB0AD              |map properties - music to play
-|0xFFB0AE-0xFFB0ED       |list of indexes, relative to whatever we're doing (items in shop, members in force (all/join/purge), etc)
+|0xFFB0AE-0xFFB0ED     |list of indexes, relative to whatever we're doing (items in shop, members in force (all/join/purge), etc)
 |0xFFB12E              |number of entries in the index list (starting at RAM:b0ae)
 |0xFFB130              |current page of items (shop or caravan)
 |0xFFB132              |current item on page (relative)
@@ -117,8 +117,8 @@
 |0xFFB584              |something to do with spell animation (current frame idx) ???
 |0xFFB58A              |list of dead members ???
 |0xFFB62A              |gold gained from previous battle action (2 bytes)
-|0xFFB62C              |amount of experience gained from action
-|0xFFB62E              |current action type; 0=attack, 1=magic, 02=item, 03=stay, 04=explode, 05=muddle, 06=laser
+|0xFFB62C              |experience gained from previous battle action (2 bytes)
+|0xFFB62E              |current battle action type; 00=attack, 01=magic, 02=item, 03=stay, 04=explode, 05=muddle, 06=laser
 |0xFFB630              |selected item/spell number for use
 |0xFFB632              |unit index targeted by item
 |0xFFB634              |selected item slot to use (00 through 03)
@@ -127,8 +127,8 @@
 |0xFFB63A              |current spell level in battle, for name/effect
 |0xFFB63C              |current item idx in battle, for name/effect
 |0xFFB63E              |number of targets reachable by current action from current position
-|0xFFB640              |number of party members in battle party (1 to 12)
-|0xFFB642              |number of party members not in battle party
+|0xFFB640              |number of current battle party members (1 to 12)
+|0xFFB642              |number of current reserve members (0 to 29)
 |0xFFB646              |holds current script number
 |0xFFB648|
 |0xFFB64A              |index of first ally in current battle (FF if none)
@@ -137,8 +137,8 @@
 |0xFFB64D              |index of last enemy in current battle (FF if none)
 |0xFFB64E              |index of current attacker in battle
 |0xFFB652              |indexes of currently available targets in battle / chosen targets during skirmish
-|0xFFB682              |indexes of party members currently in battle party
-|0xFFB68E              |indexes of party members currently not in battle party
+|0xFFB682              |indexes of current battle party members (12 slots, 1 byte each)
+|0xFFB68E              |indexes of current reserve members
 |0xFFB6C2              |terrain cost list for current unit, straight from ROM
 |0xFFB6D2              |current shop index
 |0xFFB6D4              |variable containing x position of text, for wrapping
