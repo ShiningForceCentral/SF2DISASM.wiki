@@ -640,7 +640,7 @@ Example: As soon as you choose the difficulty HARD at the game start, the flag "
 |0xF6E6-0|0307|0775|unused flag
 |0xF6E7-7|0308|0776|Goliath has placed Bowie's force on the Desktop after Bowie's force has touched the magic door and has shrunk
 |0xF6E7-6|0309|0777|King Ponpei has ordered Bowie to fight against his chess army
-|0xF6E7-5|030A|0778|King Ponpei has delivered the cotton ballon in a chest to Bowie after winning the chess battle
+|0xF6E7-5|030A|0778|King Ponpei has delivered the Cotton Balloon in a chest to Bowie after winning the chess battle
 |0xF6E7-4|030B|0779|The Cotton Balloon has popped and Bowie's force has landed in the Floor World
 |0xF6E7-3|030C|0780|A man in Floor World has tried to lift the giant ring (= Running Ring)
 |0xF6E7-2|030D|0781|Bowie has been surprised by Willard in a side passage of the Floor World
