@@ -4,50 +4,76 @@
 
 |Address |Description |
 |:-------|:-----------|
-|0xFF0000              |battle scene text message #s with arguments, all word length, stack, pixel data for tileset 3
-|0xFF1000              |pixel data for tileset 1
-|0xFF2000              |pixel data for tileset 4
-|0xFF3000              |pixel data for tileset 5, battle backgrounds
-|0xFF4400              |obstruction data for current moving character (terrain values for all movable tiles (including targetting))
-|0xFF4D00              |obstruction data for current moving character (boolean values for all movable tiles (including targetting))
-|0xFF5600              |possible targets on each map tile during battle (FF if no target) (during targetting only)
-|0xFF5F00              |obstruction data for battle map (terrain)
+|0xFF0000-             |battle scene text message #s with arguments, all word length, stack, pixel data for tileset 3
+|0xFF1000-             |pixel data for tileset 1
+|0xFF2000-             |pixel data for tileset 4
+|0xFF3000-             |pixel data for tileset 5, battle backgrounds
+|0xFF4400-             |obstruction data for current moving character (terrain values for all movable tiles (including targetting))
+|0xFF4D00-             |obstruction data for current moving character (boolean values for all movable tiles (including targetting))
+|0xFF5600-             |possible targets on each map tile during battle (FF if no target) (during targetting only)
+|0xFF5F00-0xFF5FFF     |obstruction data for battle map (terrain)
+|0xFF6000-0xFF67FF     |
 |0xFF6802              |pixel data for textbox, pixel data for tileset 2?
-|0xFF9004              |spell icon graphics (when in a status screen)
-|0xFF9304              |item icons (plus jewels of light / evil) in status screen
+|0xFF8806-             |number of targets reachable by spell action
+|0xFF8808-             |number of targets reachable by item action
+|0xFF880E-0xFF883D     |targets reachable by attack action
+|0xFF883E-0xFF886D     |targets reachable by spell action
+|0xFF886E-0xFF889D     |targets reachable by item action
+|0xFF889E-0xFF88CD     |movement to attack action targets
+|0xFF88CE-0xFF88FD     |movement to spell action targets
+|0xFF88FE-0xFF892E     |movement to item action targets
+|0xFF892E-0xFF895D     |priority of attack action targets
+|0xFF895E-0xFF898D     |priority of spell action targets
+|0xFF898E-0xFF89BD     |priority of item action targets
+|0xFF9004-             |spell icon graphics (when in a status screen)
+|0xFF9304-             |item icons (plus jewels of light / evil) in status screen
 |0xFF9803              |whether or not current enemy is currently moving (00 or FF)
-|0xFF9804              |move order for enemy (00-03, one tile per byte, until FF is found)
+|0xFF9804-             |battle entity move string (00-03, direction byte, until FF is found)
 |0xFF9B04-0xFFA303     |animating tiles used on current map
 |0xFFA304-0xFFA703     |some other kind of map tiles... possibly also animated?
-|0xFFA804-0xFFA80B     |camera pos, and layer pos/parallax?
-|0xFFA80C              |word related to screen shake effect
-|0xFFA810              |camera X relative to 0 ???
-|0xFFA812              |camera Y relative to 0 ???
-|0xFFA814              |camera X relative to map bounds ???
-|0xFFA816              |camera Y relative to map bounds ???
-|0xFFA818              |camera X dest relative to 0 ???
-|0xFFA81A              |camera Y dest relative to 0 ???
-|0xFFA81C              |camera X dest relative to map bounds ???
-|0xFFA81E              |camera Y dest relative to map bounds ???
-|0xFFA82C              |seems to hold who the current player entity is, or if player has control at all, or something like this
-|0xFFA82D              |goes to 1 very quickly when entering a house (layer disappearing?)... used in csc34_setBlocks
+|0xFFA804-0xFFA807     |viewplane A/B x-axis counters
+|0xFFA808-0xFFA80B     |viewplane A/B y-axis counters
+|0xFFA80C-0xFFA80D     |screen shake intensity
+|0xFFA80E-0xFFA80F     |
+|0xFFA810-0xFFA811     |viewplane A x-axis current offset
+|0xFFA812-0xFFA813     |viewplane A y-axis current offset
+|0xFFA814-0xFFA815     |viewplane B x-axis current offset
+|0xFFA816-0xFFA817     |viewplane B y-axis current offset
+|0xFFA818-0xFFA819     |viewplane A x-axis destination offset
+|0xFFA81A-0xFFA81B     |viewplane A y-axis destination offset
+|0xFFA81C-0xFFA81D     |viewplane B x-axis destination offset
+|0xFFA81E-0xFFA81F     |viewplane B y-axis destination offset
+|0xFFA820-0xFFA821     |viewplane A x-axis scroll speed
+|0xFFA822-0xFFA823     |viewplane A y-axis scroll speed
+|0xFFA824-0xFFA825     |viewplane B x-axis scroll speed
+|0xFFA826-0xFFA827     |viewplane B y-axis scroll speed
+|0xFFA828-0xFFA829     |
+|0xFFA82A              |
+|0xFFA82B              |[Unused]
+|0xFFA82C              |target entity of camera
+|0xFFA82D              |viewplane update bitmap; goes to 1 very quickly when entering a house (layer disappearing?)... used in csc34_setBlocks
 |0xFFA82E-0xFFA849     |map properties, loaded on map load
-|0xFFA84A              |current event type and args
+|0xFFA84A-0xFFA84F     |current event type and args
 |0xFFA84C              |related to how map transitions (eg scroll left/right/up/down)
 |0xFFA84D              |new map ID when warping to new map
 |0xFFA84E              |starting X position when warping to new map
 |0xFFA84F              |starting Y position when warping to new map
 |0xFFA850              |starting facing when warping to new map
-|0xFFA86A              |address of tile animations for current map, or FFFFFFFF if none
-|0xFFA86E              |seemingly always 1, loaded during map properties load ???
-|0xFFA870              |current map ID (originates @ FFF711?)
-|0xFFA876              |address of end of window tile information
-|0xFFA87E              |current windows information list; entries are 16 bytes (address of tiles, width, height, x, y, from/to animation coords?)
-|0xFFA902              |start of entity information
-|0xFFAF02              |tile cursor entity information
-|0xFFAF42              |holds which roof hide script we're doing (so we know which to undo); 0 when none
-|0xFFAF44              |??? (18 or 10 or 15)
-|0xFFAF46              |a byte from map properties ???
+|0xFFA851-0xFFA869     |[Unused]
+|0xFFA86A-0xFFA86D     |address of tile animations for current map, or FFFFFFFF if none
+|0xFFA86E-0xFFA86F     |counter for map animation
+|0xFFA870              |map to animate
+|0xFFA876-             |address of end of window tile information
+|0xFFA87E-0xFFA8FD     |current windows information list; entries are 16 bytes (address of tiles, width, height, x, y, from/to animation coords?)
+|0xFFA900              |
+|0xFFA901              |[Unused]
+|0xFFA902-0xFFAF21     |entity information
+|0xFFAF02-0xFFAF21     |tile cursor entity information
+|0xFFAF22-             |controlled entity and followers
+|0xFFAF42-0xFFAF43     |holds which roof hide script we're doing (so we know which to undo); 0 when none
+|0xFFAF44-0xFFAF45     |sprite size
+|0xFFAF46              |map area layer type
+|0xFFAF47-0xFFAF66     |[Unused] (byte for each ally in unused subroutine)
 |0xFFAF70              |Huffman barrel
 |0xFFAF72              |Huffman length
 |0xFFAF74              |decoded symbol
