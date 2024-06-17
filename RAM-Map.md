@@ -74,50 +74,112 @@
 |0xFFAF44-0xFFAF45     |sprite size
 |0xFFAF46              |map area layer type
 |0xFFAF47-0xFFAF66     |[Unused] (byte for each ally in unused subroutine)
-|0xFFAF70              |Huffman barrel
-|0xFFAF72              |Huffman length
+|0xFFAF67              |number of sprites to load (for death spin/explosion)
+|0xFFAF68              |[Unused]
+|0xFFAF69              |
+|0xFFAF6A              |
+|0xFFAF6B              |
+|0xFFAF6C-0xFFAF6D     |index for text window
+|0xFFAF6E-0xFFAF6F     |text tile offset
+|0xFFAF70-0xFFAF71     |Huffman barrel
+|0xFFAF72-0xFFAF73     |Huffman length
 |0xFFAF74              |decoded symbol
-|0xFFAF7A              |list of items/spells for diamond-menu
+|0xFFAF75              |[Unused]
+|0xFFAF76-0xFFAF79     |index for combatant ministatus window
+|0xFFAF7A-0xFFAF81     |list of items/spells for diamond-menus
 |0xFFAF7A              |area of effect for spells and whatnot (word)
-|0xFFAF90              |battle: tile position of currently moving (x, y)
-|0xFFAFA0              |64 1-byte slots for entities ???
+|0xFFAF82-0xFFAF8B     |levelup arguments (HP/MP/ATT/DEF/AGI)
+|0xFFAF8C              |current ministatus page
+|0xFFAF8D              |[Unused]
+|0xFFAF8E              |cursor radius
+|0xFFAF8F              |[Unused]
+|0xFFAF90-0xFFAF91     |tile position of moving combatant destination (x, y)
+|0xFFAF92              |[Unused]
+|0xFFAF93              |
+|0xFFAF94-0xFFAF9D     |[Unused]
+|0xFFAF9E              |
+|0xFFAF9F              |[Unused]
+|0xFFAFA0-0xFFAFDF     |64 1-byte slots for entities ???
+|0xFFAFA1-0xFFAFA9     |battlescene battlesprite vdp toggle (0/1, 9 32x32 px sprites)
+|0xFFAFAA-0xFFAFAD     |battlescene weaponsprite vdp toggle (0/1, 4 32x32 px sprites)
+|0xFFAFAE-0xFFAFB0     |battlescene groundsprite vdp toggle (0/1, 3 32x32 px sprites)
+|0xFFAFE0-0xFFAFE6     |[Unused]
 |0xFFAFE7              |current diamenu choice (0-3)
-|0xFFAFFE              |holds number of tiles to change for eye animation
-|0xFFB000              |start of eye animation data (x pos, y pos, new tile index (2 bytes))
-|0xFFB03C              |holds counter for portrait blink (blinks when 0 and resets)
-|0xFFB03E              |holds number of tiles to change for mouth animation
-|0xFFB040              |start of mouth animation data (x pos, y pos, new tile index (2 bytes))
-|0xFFB07C              |counter of some sort relating to portrait only ???
-|0xFFB07E              |offset ???
+|0xFFAFE8-0xFFAFFA     |[Unused]
+|0xFFAFFB              |text counter (decrements every symbol) (0 is speech sound/1 is muted)
+|0xFFAFFC-0xFFAFFD     |[Unused]
+|0xFFAFFE-0xFFAFFF     |holds number of entries for blink animation
+|0xFFB000-0xFFB03B     |blink animation data (x pos, y pos, new tile index (2 bytes), 15 entries)
+|0xFFB03C-0xFFB03D     |holds counter for portrait blink (blinks when 0 and resets)
+|0xFFB03E-0xFFB03F     |holds number of entries for speech animation
+|0xFFB040-0xFFB07B     |speech animation data (x pos, y pos, new tile index (2 bytes), 15 entries)
+|0xFFB07C-0xFFB07D     |counter of some sort relating to portrait only ???
+|0xFFB07E-0xFFB07F     |portrait vdp tile bitfield
 |0xFFB080              |state of portrait window (0-3: static, blink+mouth, blink, mouth?)
-|0xFFB081              |textbox type, or whether there's a portrait?
-|0xFFB083              |flag for whether or not we're done with typewritering
-|0xFFB084              |state of mouth (0-1)
-|0xFFB096              |width of current window in tiles???
-|0xFFB096              |walking sound ($4F normally, $63 if Chirrup, $00 outside battle)
-|0xFFB09C              |which sound to use for speech blips
-|0xFFB09E              |highest sound ???
-|0xFFB0A0              |currently used portrait
+|0xFFB080-0xFFB081     |index for portrait window
+|0xFFB082              |toggle to prevent portrait animation (0 stop animation)
+|0xFFB083              |state of mouth (0 is old/1 is new tiles)
+|0xFFB084              |state of portrait animation mirroring
+|0xFFB085              |state of portrait location
+|0xFFB086-0xFFB087     |index for gold window
+|0xFFB088-0xFFB089     |index for land effect window
+|0xFFB08A-0xFFB08B     |index for timer window
+|0xFFB08C-0xFFB08D     |index for name window
+|0xFFB08E-0xFFB08F     |battle actor x-axis offset
+|0xFFB090-0xFFB091     |battle actor y-axis offset
+|0xFFB092-0xFFB093     |battle target x-axis offset
+|0xFFB094-0xFFB095     |battle target y-axis offset
+|0xFFB096-0xFFB097     |width of ministatus window
+|0xFFB098-0xFFB099     |walking sound ($4F normally, $63 if Chirrup, $00 outside battle)
+|0xFFB09A-0xFFB09B     |index for save slot
+|0xFFB09C-0xFFB09D     |speech sound
+|0xFFB09E-0xFFB09F     |speech sound copy
+|0xFFB0A0-0xFFB0A1     |currently used portrait
+|0xFFB0A2              |[Unused]
+|0xFFB0A3              |
+|0xFFB0A4-0xFFB0A5     |ROM checksum
+|0xFFB0A6-0xFFB0A7     |[Unused]
 |0xFFB0A8              |special turbo; $00 (not set) or $FF (set)
 |0xFFB0A9              |debug mode code; $00 (not entered) or $FF (entered)
 |0xFFB0AA              |control opponent; $00 (not set) or $FF (set)
 |0xFFB0AB              |auto battle; $00 (not set) or $FF (set)
 |0xFFB0AC              |cheat mode config code; $00 (not entered) or $FF (entered)
 |0xFFB0AD              |map properties - music to play
-|0xFFB0AE-0xFFB0ED     |list of indexes, relative to whatever we're doing (items in shop, members in force (all/join/purge), etc)
-|0xFFB12E              |number of entries in the index list (starting at RAM:b0ae)
-|0xFFB130              |current page of items (shop or caravan)
-|0xFFB132              |current item on page (relative)
-|0xFFB134              |number of items on page
-|0xFFB136              |current selection in member screen (absolute, refers to first entry)
-|0xFFB138              |current selection in member screen (relative)
+|0xFFB0AE-0xFFB12D     |multipurpose index list (items in shop, members in force (all/join/purge), etc)
+|0xFFB12E-0xFFB12F     |number of entries in multipurpose list
+|0xFFB130-0xFFB131     |current page of items (shop or caravan)
+|0xFFB132-0xFFB133     |current item on page (relative)
+|0xFFB134-0xFFB135     |number of items on page
+|0xFFB136-0xFFB137     |first memberlist entry displayed (absolute, refers to first entry)
+|0xFFB138-0xFFB139     |selected memberlist entry (relative)
+|0xFFB13A-0xFFB13B     |selected item index
+|0xFFB13C              |
+|0xFFB13D              |current memberlist page
+|0xFFB13E              |[Unused]
 |0xFFB13F              |textbox state ??? (1 normally, 2 when animating in or out, 3 when displayed)
-|0xFFB140              |1-byte slots containing the entity number of every PC
-|0xFFB160              |1-byte slots containing the entity number of loaded NPCs
-|0xFFB188              |music play in battle; 02=unpro, 03=promo, 05=enemy, 06=boss, 07=zeon
-|0xFFB18A              |currently moving battle entity
-|0xFFB18C              |currently moving battle entity's action (spell or item idx)
+|0xFFB140-0xFFB15F     |combatant entity index for allies
+|0xFFB160-0xFFB17F     |combatant entity index for enemies
+|0xFFB160-0xFFB17F     |exploration entity indexes
+|0xFFB16F              |combatant entity index for "Jar"
+|0xFFB180-0xFFB181     |chest contents
+|0xFFB182-0xFFB187     |[Unused]
+|0xFFB188              |battlescene music; 02=unpro, 03=promo, 05=enemy, 06=boss, 07=zeon
+|0xFFB189              |[Unused]
+|0xFFB18A-0xFFB18B     |currently moving battle entity
+|0xFFB18C-0xFFB18D     |currently moving battle entity's selected spell/item index
+|0xFFB18E-0xFFB18F     |
+|0xFFB190-0xFFB193     |[Unused]
+|0xFFB194-0xFFB195     |camera movement speed
+|0xFFB196-0xFFB197     |step counter (for random battles)
+|0xFFB198              |
+|0xFFB199              |
 |0xFFB19A              |whether or not camera has to move (00 or FF)
+|0xFFB19B              |[Unused]
+|0xFFB19C-0xFFB19F     |address offset for after intro
+|0xFFB1A0-0xFFB1A3     |entity walking param
+|0xFFB1A4-0xFFB1A7     |
+|0xFFB1A8-0xFFB1A9     |warp sound
+|0xFFB1AA-0xFFB1AD     |pointer for config mode or credits 
 |0xFFB1AC              |stores enemy targetting AI command for each monster
 |0xFFB1DC              |stores movement AI command for each monster
 |0xFFB3CC              |frame counter for battle scene
